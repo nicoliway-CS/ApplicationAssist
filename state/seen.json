@@ -1,7 +1,7 @@
 {
   "bootstrapped": true,
-  "last_checked": "2026-11-28T13:42:55.461923+00:00",
-  "last_day_separator": "2026-11-27",
+  "last_checked": "2026-11-28T21:24:28.257886+00:00",
+  "last_day_separator": "2026-11-28",
   "postings": {
     "00090a90034254b0": {
       "company": "Toyota Research Institute",
@@ -341,6 +341,13 @@
       "first_seen": "2026-10-06T09:28:51.267550+00:00",
       "title": "Systems Software Engineer Intern"
     },
+    "05a28cf3ffc872da": {
+      "company": "Honeywell",
+      "first_seen": "2026-11-28T21:24:28.257886+00:00",
+      "silent": true,
+      "title": "Spring 2027 Artificial Intelligence/Machine Learning Co-Op",
+      "url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/158958"
+    },
     "05f10189e4384ba5": {
       "company": "Dell Technologies",
       "first_seen": "2026-11-03T18:06:34.044134+00:00",
@@ -660,6 +667,13 @@
       "title": "R&D Software Engineering Intern",
       "url": "https://jobs.keysight.com/jobs/54388?icims=1"
     },
+    "0b0fcb3448ae14f3": {
+      "company": "Honeywell",
+      "first_seen": "2026-11-28T21:24:28.257886+00:00",
+      "silent": true,
+      "title": "Embedded Engineer - Summer 2027 Intern - US Person Required",
+      "url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/155561"
+    },
     "0b1a10900cdccdf7": {
       "company": "Tesla",
       "first_seen": "2026-09-22T06:54:05.494840+00:00",
@@ -907,6 +921,13 @@
       "company": "Johnson & Johnson",
       "first_seen": "2026-08-31T22:23:38.257373+00:00",
       "title": "R&D Applications"
+    },
+    "0ef337f6d5609aab": {
+      "company": "Honeywell",
+      "first_seen": "2026-11-28T21:24:28.257886+00:00",
+      "silent": true,
+      "title": "Spring 2027 Software Engineering Co-op",
+      "url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/158957"
     },
     "0f1e8ba544541378": {
       "company": "T-Mobile",
@@ -2174,6 +2195,13 @@
       "company": "Tesla",
       "first_seen": "2026-10-01T02:35:39.147997+00:00",
       "title": "Commercial UI Software Engineer Intern"
+    },
+    "23334650e28ebbd7": {
+      "company": "Honeywell",
+      "first_seen": "2026-11-28T21:24:28.257886+00:00",
+      "silent": true,
+      "title": "Artificial Intelligence/Machine Learning - Summer 2027 Intern",
+      "url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/155522"
     },
     "2345b44c4d6009bf": {
       "company": "Licorne Society",
@@ -4298,6 +4326,13 @@
       "title": "Machine Learning Scientist Intern - Local Services",
       "url": "https://lifeattiktok.com/search/7703925583541979445"
     },
+    "47c22d8b7f81a0d1": {
+      "company": "Honeywell",
+      "first_seen": "2026-11-28T21:24:28.257886+00:00",
+      "silent": true,
+      "title": "Embedded Engineer - Summer 2027 Intern",
+      "url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/155562"
+    },
     "47e02fd73c9840e4": {
       "company": "KLA Corporation",
       "first_seen": "2026-10-23T23:42:16.991557+00:00",
@@ -4541,6 +4576,13 @@
       "silent": true,
       "title": "Software Engineer Intern",
       "url": "https://careers.garmin.com/jobs/19848?icims=1"
+    },
+    "4b4a7f75d984d721": {
+      "company": "Honeywell",
+      "first_seen": "2026-11-28T21:24:28.257886+00:00",
+      "silent": true,
+      "title": "Software Engineer & Computer Science - Summer 2027 Intern - US Person Required",
+      "url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/155557"
     },
     "4b598314ff638cbb": {
       "company": "Microsoft",
@@ -6446,6 +6488,12 @@
       "company": "Applied Materials",
       "first_seen": "2026-10-09T19:05:30.589882+00:00",
       "title": "Electrical Engineer Intern - Controls/PCB"
+    },
+    "64ea002d76dd1385": {
+      "company": "Pinterest",
+      "first_seen": "2026-11-28T21:24:28.257886+00:00",
+      "title": "Software Engineer Intern",
+      "url": "https://go.vansh.nyc/1M4"
     },
     "6515d05a05749f8b": {
       "company": "Toyota Research Institute",
@@ -9449,6 +9497,13 @@
       "title": "Software Engineer Intern - Core - Infrastructure & Security",
       "url": "https://jobs.ashbyhq.com/snowflake/e194759e-3a20-47c9-868d-f47179613897/application?embed=true"
     },
+    "947d32c7bdadbbed": {
+      "company": "HP",
+      "first_seen": "2026-11-28T21:24:28.257886+00:00",
+      "silent": true,
+      "title": "Software Engineering Intern - Connectivity - HP IQ",
+      "url": "https://hp.wd5.myworkdayjobs.com/en-US/externalcareersite/job/San-Francisco-California-United-States-of-America/Software-Engineering-Intern--Connectivity---HP-IQ_UNI4812-1"
+    },
     "94a4e1d4b1507998": {
       "company": "GlobalFoundries",
       "first_seen": "2026-09-03T16:54:32.660528+00:00",
@@ -10482,6 +10537,13 @@
       "company": "Lawrence Berkeley National Laboratory",
       "first_seen": "2026-09-02T10:34:08.176345+00:00",
       "title": "Computing Sciences Fellow - Computing Sciences"
+    },
+    "a5c4e79a0b218f30": {
+      "company": "Lutron",
+      "first_seen": "2026-11-28T21:24:28.257886+00:00",
+      "silent": true,
+      "title": "Summer 2027 - Embedded Firmware Engineering Intern - Boston - MA",
+      "url": "https://studentopportunities-lutron.icims.com/jobs/5360/summer-2027---embedded-firmware-engineering-intern---boston%2c-ma/job"
     },
     "a5c57a72c30fbcc6": {
       "company": "Boston Scientific",
@@ -12106,6 +12168,13 @@
       "company": "Textron",
       "first_seen": "2026-09-08T23:43:19.497123+00:00",
       "title": "Software Engineer Intern"
+    },
+    "be7f77ce0750aa81": {
+      "company": "Honeywell",
+      "first_seen": "2026-11-28T21:24:28.257886+00:00",
+      "silent": true,
+      "title": "Software Engineer Co-Op - Spring/Summer 2027",
+      "url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/158088"
     },
     "bedba2b221b60934": {
       "company": "Meta",
@@ -13860,6 +13929,13 @@
       "first_seen": "2026-11-07T01:19:39.508770+00:00",
       "title": "Software Engineer Intern - SI Reinforcement Learning"
     },
+    "d6dc3f7b47f377f6": {
+      "company": "General Motors",
+      "first_seen": "2026-11-28T21:24:28.257886+00:00",
+      "silent": true,
+      "title": "2027 Summer Intern - SEAM - Embodied AI - Masters",
+      "url": "https://generalmotors.wd5.myworkdayjobs.com/en-US/careers_gm/job/Sunnyvale-California-United-States-of-America/XMLNAME-2027-Summer-Intern--SEAM--Embodied-AI--Masters-_JR-202622537"
+    },
     "d6e37c6b46c70d4b": {
       "company": "Visa",
       "first_seen": "2026-11-26T23:07:38.585465+00:00",
@@ -14254,6 +14330,13 @@
       "silent": true,
       "title": "Applied Scientist Intern",
       "url": "https://careers.roblox.com/jobs/8242621?gh_jid=8242621"
+    },
+    "dbf8b081635559d1": {
+      "company": "State Street",
+      "first_seen": "2026-11-28T21:24:28.257886+00:00",
+      "silent": true,
+      "title": "Software Engineer - Intergration Services - Full-time Internship - Jan - June 2027",
+      "url": "https://statestreet.wd1.myworkdayjobs.com/en-US/global/job/Quincy-Massachusetts/Software-Engineer--Intergration-Services----Full-time-Internship--Jan---June-2027-_R-801234"
     },
     "dbfc0e94395785d8": {
       "company": "Tesla",
@@ -15947,6 +16030,13 @@
       "silent": true,
       "title": "Applied Science Intern - Gen AI & Large Language Models",
       "url": "https://amazon.jobs/en/jobs/10564589/2027-applied-science-internship-gen-ai-large-language-models-united-states-phd-student-science-recruiting"
+    },
+    "f48e6b7287873db0": {
+      "company": "Lutron",
+      "first_seen": "2026-11-28T21:24:28.257886+00:00",
+      "silent": true,
+      "title": "Summer 2027 - Embedded Firmware Engineering Intern - Austin - TX",
+      "url": "https://studentopportunities-lutron.icims.com/jobs/5361/summer-2027---embedded-firmware-engineering-intern---austin%2c-tx/job"
     },
     "f49d80e7cb4d523c": {
       "company": "Marvell",
