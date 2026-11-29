@@ -1,6 +1,6 @@
 {
   "bootstrapped": true,
-  "last_checked": "2026-11-29T02:26:49.434376+00:00",
+  "last_checked": "2026-11-29T10:51:14.289654+00:00",
   "last_day_separator": "2026-11-28",
   "postings": {
     "00090a90034254b0": {
@@ -1830,11 +1830,6 @@
       "title": "DSP/ML Research Engineer Intern - Summer 2027",
       "url": "https://boseallaboutme.wd503.myworkdayjobs.com/en-US/bose_careers/job/US-MA---Framingham/DSP-ML-Research-Engineer-Intern---Summer-2027_R29371"
     },
-    "1dd113536dd39881": {
-      "company": "ABB",
-      "first_seen": "2026-08-31T10:28:08.717299+00:00",
-      "title": "Technical Product Manager - Grid Components Medium Voltage - f/m/d"
-    },
     "1e14364576f343cd": {
       "company": "Zoox",
       "first_seen": "2026-11-12T11:51:45.625509+00:00",
@@ -2016,11 +2011,6 @@
       "company": "Waymo",
       "first_seen": "2026-09-23T23:15:19.794046+00:00",
       "title": "Machine Learning Engineer Intern - Road Understanding"
-    },
-    "20c54e70142b5f67": {
-      "company": "BP",
-      "first_seen": "2026-08-31T10:28:08.717299+00:00",
-      "title": "Trading Graduate Program - Trading"
     },
     "20d89b030caf39cd": {
       "company": "Theodo Data & AI",
@@ -4764,11 +4754,6 @@
       "title": "Applied Scientist Intern - Reinforcement Learning & Optimization - Machine Learning",
       "url": "https://amazon.jobs/en/jobs/10564597/2027-applied-science-internship-reinforcement-learning-optimization-machine-learning-united-states-phd-student-science-recruiting"
     },
-    "4d7360a1decb5239": {
-      "company": "Mass General Brigham",
-      "first_seen": "2026-08-31T10:28:08.717299+00:00",
-      "title": "Research Data Analyst"
-    },
     "4d911069dddfc854": {
       "company": "RTX",
       "first_seen": "2026-10-21T05:25:54.136307+00:00",
@@ -6016,11 +6001,6 @@
       "company": "L3Harris Technologies",
       "first_seen": "2026-10-27T01:01:34.908056+00:00",
       "title": "Software Engineering Intern"
-    },
-    "5df3fa296d86c8b0": {
-      "company": "BP",
-      "first_seen": "2026-08-31T10:28:08.717299+00:00",
-      "title": "Supply and Shipping Graduate Program - Origination - Trading"
     },
     "5e07dc4037cc6073": {
       "company": "TikTok",
@@ -7681,11 +7661,6 @@
       "company": "Unseenlabs",
       "first_seen": "2026-09-01T13:02:29.035756+00:00",
       "title": "Ingénieur Test et Validation Logiciel embarqué F/H"
-    },
-    "7647b0ad72aa9079": {
-      "company": "BP",
-      "first_seen": "2026-08-31T10:28:08.717299+00:00",
-      "title": "Supply, Trading & Shipping Graduate - Analytics - Trading"
     },
     "765036d63eb5166d": {
       "company": "ByteDance",
@@ -9777,11 +9752,6 @@
       "silent": true,
       "title": "2027 Summer Intern - Machine Learning - MS/PhD - Simulation Realism - World Model",
       "url": "https://careers.withwaymo.com/jobs?gh_jid=8358262"
-    },
-    "9834d677563f818e": {
-      "company": "Rambus",
-      "first_seen": "2026-08-31T03:25:45.070362+00:00",
-      "title": "Design Engineer New Grad - Digital"
     },
     "98493ef4a4c095b9": {
       "company": "Hewlett Packard Enterprise",
@@ -12715,11 +12685,6 @@
       "first_seen": "2026-10-06T02:36:24.800917+00:00",
       "title": "Software Engineer Intern - CWL"
     },
-    "c704ec304d4a457e": {
-      "company": "BP",
-      "first_seen": "2026-08-31T10:28:08.717299+00:00",
-      "title": "Operations Graduate Program - Trading"
-    },
     "c70d9d9c9d2d8835": {
       "company": "Micron Technology",
       "first_seen": "2026-11-18T01:52:19.097837+00:00",
@@ -12906,11 +12871,6 @@
       "company": "Licorne Society",
       "first_seen": "2026-09-01T13:02:29.035756+00:00",
       "title": "Architecte Cloud & Infrastructure Azure- (H/F)"
-    },
-    "c945b964fc47d2b2": {
-      "company": "Hewlett Packard Enterprise",
-      "first_seen": "2026-08-31T10:28:08.717299+00:00",
-      "title": "HPC Technical Consultant"
     },
     "c9774a2aa8a58909": {
       "company": "Hewlett Packard Enterprise",
@@ -15575,11 +15535,6 @@
       "first_seen": "2026-09-02T18:27:00.115446+00:00",
       "title": "Software Engineer Fullstack - CDI Paris - Theodo FinTech"
     },
-    "eeeb25b4aa9fe2c2": {
-      "company": "BP",
-      "first_seen": "2026-08-31T10:28:08.717299+00:00",
-      "title": "Supply and Shipping Graduate Program - Trading"
-    },
     "eef6cb8c9f08e5e2": {
       "company": "Rivian",
       "first_seen": "2026-11-12T11:51:45.625509+00:00",
@@ -16593,11 +16548,6 @@
       "title": "Summer 2027 - Software Engineer Intern",
       "url": "https://jobs.lever.co/shieldai/8c850c75-081d-4d09-bebf-096379a93010"
     },
-    "fc6ded929a04ad87": {
-      "company": "Micron Technology",
-      "first_seen": "2026-08-31T10:28:08.717299+00:00",
-      "title": "R&D Equipment Engineer New Grad - TSE"
-    },
     "fc6fd73fa5334df3": {
       "company": "Nexity",
       "first_seen": "2026-09-03T16:54:32.660528+00:00",
@@ -16726,11 +16676,6 @@
       "first_seen": "2026-11-20T04:12:50.934535+00:00",
       "title": "Analog Design Engineer Intern - Gan Device",
       "url": "https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25020327"
-    },
-    "fdcae51a5d590d12": {
-      "company": "BP",
-      "first_seen": "2026-08-31T10:28:08.717299+00:00",
-      "title": "Analytics Graduate Program - Trading"
     },
     "fdd44fe004c00a81": {
       "company": "Cadence Design Systems",
