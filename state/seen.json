@@ -1,6 +1,6 @@
 {
   "bootstrapped": true,
-  "last_checked": "2026-11-28T21:24:28.257886+00:00",
+  "last_checked": "2026-11-29T02:26:49.434376+00:00",
   "last_day_separator": "2026-11-28",
   "postings": {
     "00090a90034254b0": {
@@ -3885,11 +3885,6 @@
       "first_seen": "2026-09-02T00:56:04.972795+00:00",
       "title": "Software Engineer 1 / Early Career - Backend C++/Linux/AWS-S3"
     },
-    "412e645257781e52": {
-      "company": "Applied Materials",
-      "first_seen": "2026-08-30T23:07:42.993417+00:00",
-      "title": "Support Engineer 1 - Global Support"
-    },
     "413f49a629dc600f": {
       "company": "NVIDIA",
       "first_seen": "2026-11-12T11:51:45.625509+00:00",
@@ -6719,6 +6714,12 @@
       "company": "Honeywell",
       "first_seen": "2026-09-05T04:31:14.101800+00:00",
       "title": "Software Engineer Intern - Computer Science"
+    },
+    "67e247d32df30c18": {
+      "company": "T-Mobile",
+      "first_seen": "2026-11-29T02:26:49.434376+00:00",
+      "title": "Summer 2027 Software Engineering Intern",
+      "url": "https://tmobile.wd1.myworkdayjobs.com/en-US/external/job/Overland-Park-Kansas/Summer-2027-Software-Engineering-Intern_REQ381368"
     },
     "67fefceff780e776": {
       "company": "RTX",
@@ -11144,6 +11145,13 @@
       "silent": true,
       "title": "Research Scientist Intern - Ranking & Recommendations",
       "url": "https://metacareers.com/jobs/1625515955324134"
+    },
+    "af347e02ad06049f": {
+      "company": "Rockwell Automation",
+      "first_seen": "2026-11-29T02:26:49.434376+00:00",
+      "silent": true,
+      "title": "Intern - Content IDE Software Development - LCS",
+      "url": "https://rockwellautomation.wd1.myworkdayjobs.com/en-US/external_rockwell_automation/job/Mayfield-Heights-Ohio-United-States/Intern--Content-IDE-Software-Development--LCS-_R26-5010-2"
     },
     "af3fdb57e9fd2447": {
       "company": "Motorola",
@@ -16740,6 +16748,13 @@
       "company": "Haiku",
       "first_seen": "2026-08-31T17:50:38.499502+00:00",
       "title": "Designer / Motion Designer / AI Artist"
+    },
+    "fdef56075c557648": {
+      "company": "State Street",
+      "first_seen": "2026-11-29T02:26:49.434376+00:00",
+      "silent": true,
+      "title": "Agentic AI Engineering - Technology Intern - Full-time Internship - Jan - June 2027",
+      "url": "https://statestreet.wd1.myworkdayjobs.com/en-US/global/job/Burlington-Massachusetts/Agentic-AI-Engineering--Technology-Intern---Full-time-Internship--Jan---June-2027-_R-801277"
     },
     "fdf958c89d28f810": {
       "company": "RTX",
