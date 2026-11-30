@@ -1,6 +1,6 @@
 {
   "bootstrapped": true,
-  "last_checked": "2026-11-29T18:56:39.037483+00:00",
+  "last_checked": "2026-11-30T01:11:22.485780+00:00",
   "last_day_separator": "2026-11-28",
   "postings": {
     "00090a90034254b0": {
@@ -181,11 +181,6 @@
       "title": "Software Engineer Intern - Real Time Aviation Data",
       "url": "https://careers.garmin.com/jobs/20081?icims=1"
     },
-    "02a5003a047929b6": {
-      "company": "FLSmidth",
-      "first_seen": "2026-08-31T22:23:38.257373+00:00",
-      "title": "Technical Product Development Engineer 1"
-    },
     "02a5746aa03f8af1": {
       "company": "TikTok",
       "first_seen": "2026-11-12T11:51:45.625509+00:00",
@@ -294,6 +289,13 @@
       "company": "KLA",
       "first_seen": "2026-11-02T20:32:12.332878+00:00",
       "title": "Software Engineer Intern"
+    },
+    "04cf1b976b6f62b2": {
+      "company": "Honeywell",
+      "first_seen": "2026-11-30T01:11:22.485780+00:00",
+      "silent": true,
+      "title": "Software Engineer & Computer Science - Summer 2027 Intern",
+      "url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/155558"
     },
     "04d5ce8577f696c0": {
       "company": "TikTok",
@@ -896,11 +898,6 @@
       "company": "Capgemini",
       "first_seen": "2026-09-02T14:56:34.436204+00:00",
       "title": "Ingénieure / Ingénieur logiciel fullstack expérimenté"
-    },
-    "0eedf7353e8f5b06": {
-      "company": "Johnson & Johnson",
-      "first_seen": "2026-08-31T22:23:38.257373+00:00",
-      "title": "R&D Applications"
     },
     "0ef337f6d5609aab": {
       "company": "Honeywell",
@@ -2108,11 +2105,6 @@
       "title": "Generative AI based Imaging and Video R&D Intern",
       "url": "https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8927216002"
     },
-    "22ab5f91699409bb": {
-      "company": "Capital One",
-      "first_seen": "2026-08-31T22:23:38.257373+00:00",
-      "title": "Technology Development Program Associate"
-    },
     "22b56a15452c2592": {
       "company": "Amazon",
       "first_seen": "2026-11-12T11:51:45.625509+00:00",
@@ -2424,11 +2416,6 @@
       "first_seen": "2026-11-21T02:06:07.264563+00:00",
       "title": "Software Engineering Intern, AI Platform, Autonomy",
       "url": "https://go.vansh.nyc/1F3"
-    },
-    "28bbd93f590d456f": {
-      "company": "Bristol Myers Squibb",
-      "first_seen": "2026-08-31T22:23:38.257373+00:00",
-      "title": "Technology Rotational Development Program Associate"
     },
     "28d30c419241e38e": {
       "company": "Amazon",
@@ -3346,6 +3333,13 @@
       "first_seen": "2026-10-08T06:43:41.074868+00:00",
       "title": "Manufacturing Test Engineer Intern"
     },
+    "38e8d72627134802": {
+      "company": "Lutron",
+      "first_seen": "2026-11-30T01:11:22.485780+00:00",
+      "silent": true,
+      "title": "Spring 2027 - Embedded Software Engineering Co-op - Philadelphia - PA",
+      "url": "https://studentopportunities-lutron.icims.com/jobs/5364/spring-2027---embedded-software-engineering-co-op---philadelphia%2c-pa/job"
+    },
     "38ee2c54da3846a5": {
       "company": "Tesla",
       "first_seen": "2026-09-14T22:47:49.941818+00:00",
@@ -3719,11 +3713,6 @@
       "title": "Research Scientist Intern - Graphics - ML",
       "url": "https://intel.wd1.myworkdayjobs.com/en-us/external/job/Virtual-US/Research-Scientist-Intern---Graphics--ML_JR0287525"
     },
-    "3f69c7f249ff5c92": {
-      "company": "The Home Depot",
-      "first_seen": "2026-08-31T22:23:38.257373+00:00",
-      "title": "Associate Product Manager - Product Management Program"
-    },
     "3f7b99510ba9084c": {
       "company": "NVIDIA",
       "first_seen": "2026-11-12T11:51:45.625509+00:00",
@@ -3762,6 +3751,13 @@
       "company": "Micron Technology",
       "first_seen": "2026-09-03T19:37:17.688890+00:00",
       "title": "Design Verification Quality Engineer"
+    },
+    "3fdff7765b68702d": {
+      "company": "T-Mobile",
+      "first_seen": "2026-11-30T01:11:22.485780+00:00",
+      "silent": true,
+      "title": "Summer 2027 Database Platform Engineering Site Reliability Engineering - SRE - Internship",
+      "url": "https://tmobile.wd1.myworkdayjobs.com/en-US/external/job/Atlanta-Georgia/Summer-2027-Database-Platform-Engineering-Site-Reliability-Engineering---SRE---Internship_REQ380923"
     },
     "40144f42c8e86777": {
       "company": "Theodo FinTech",
@@ -3836,11 +3832,6 @@
       "company": "RTX",
       "first_seen": "2026-09-08T23:43:19.497123+00:00",
       "title": "Digital Design Electrical Engineer Intern - Summer 2027"
-    },
-    "41efa263be596a6e": {
-      "company": "Micron Technology",
-      "first_seen": "2026-08-31T22:23:38.257373+00:00",
-      "title": "Design Readiness Engineer New Grad"
     },
     "41fc01d9133eb819": {
       "company": "Marvell",
@@ -5469,11 +5460,6 @@
       "first_seen": "2026-09-01T13:02:29.035756+00:00",
       "title": "DevOps - H/F"
     },
-    "5790ccd80b0ef47a": {
-      "company": "Intel",
-      "first_seen": "2026-08-31T22:23:38.257373+00:00",
-      "title": "CPU Core Physical Design Engineer"
-    },
     "57d4070ddca66098": {
       "company": "TikTok",
       "first_seen": "2026-11-13T21:32:42.721333+00:00",
@@ -6421,6 +6407,13 @@
       "company": "GE Aerospace",
       "first_seen": "2026-09-05T04:31:14.101800+00:00",
       "title": "Engines Engineering Intern - Computer or Software Engineering"
+    },
+    "6582bc441937bf62": {
+      "company": "Rockwell Automation",
+      "first_seen": "2026-11-30T01:11:22.485780+00:00",
+      "silent": true,
+      "title": "Intern - Embedded Controls Engineering",
+      "url": "https://rockwellautomation.wd1.myworkdayjobs.com/en-US/external_rockwell_automation/job/Orlando-Florida-United-States/Intern---Embedded-Controls-Engineering_R26-5043-2"
     },
     "6587a7e8edcd1e56": {
       "company": "Microsoft",
@@ -9315,6 +9308,13 @@
       "title": "Software Engineering Intern - Connectivity - HP IQ",
       "url": "https://hp.wd5.myworkdayjobs.com/en-US/externalcareersite/job/San-Francisco-California-United-States-of-America/Software-Engineering-Intern--Connectivity---HP-IQ_UNI4812-1"
     },
+    "949489ca9978b5a5": {
+      "company": "HP",
+      "first_seen": "2026-11-30T01:11:22.485780+00:00",
+      "silent": true,
+      "title": "Software Product Security Intern - HP IQ",
+      "url": "https://hp.wd5.myworkdayjobs.com/en-US/externalcareersite/job/San-Francisco-California-United-States-of-America/Software-Product-Security-Intern---HP-IQ_UNI4810-2"
+    },
     "94a4e1d4b1507998": {
       "company": "GlobalFoundries",
       "first_seen": "2026-09-03T16:54:32.660528+00:00",
@@ -9351,6 +9351,13 @@
       "company": "Safran",
       "first_seen": "2026-09-01T13:02:29.035756+00:00",
       "title": "SAP Analyst Finance F/H"
+    },
+    "95387d873b82ddea": {
+      "company": "State Street",
+      "first_seen": "2026-11-30T01:11:22.485780+00:00",
+      "silent": true,
+      "title": "Software Engineering Intern - Full-time Internship - Jan - June 2027",
+      "url": "https://statestreet.wd1.myworkdayjobs.com/en-US/global/job/Boston-Massachusetts/Software-Engineering-Intern---Full-time-Internship--Jan---June-2027-_R-801272"
     },
     "954430bafc99aa0a": {
       "company": "Honeywell",
@@ -10790,11 +10797,6 @@
       "first_seen": "2026-11-03T10:10:23.520243+00:00",
       "title": "Electrical Engineer Co-op Intern"
     },
-    "ac8d238cf1633917": {
-      "company": "AMD",
-      "first_seen": "2026-08-31T22:23:38.257373+00:00",
-      "title": "AI Applications Engineer - Wired and Wireless Business Team - Adaptive and Embedded Computing Group"
-    },
     "ac911ce68fb43b78": {
       "company": "Shield AI",
       "first_seen": "2026-09-10T05:23:25.980515+00:00",
@@ -11226,6 +11228,13 @@
       "title": "Research Scientist Intern",
       "url": "https://jobs.bytedance.com/en/position/7667379218929780997/detail"
     },
+    "b3248ef01462a57d": {
+      "company": "General Motors",
+      "first_seen": "2026-11-30T01:11:22.485780+00:00",
+      "silent": true,
+      "title": "2027 Summer Intern - Data Scaling - Embodied AI - Masters",
+      "url": "https://generalmotors.wd5.myworkdayjobs.com/en-US/careers_gm/job/Sunnyvale-California-United-States-of-America/XMLNAME-2027-Summer-Intern---Data-Scaling--Embodied-AI--Masters-_JR-202622540"
+    },
     "b32e7401609eedd0": {
       "company": "Lucid Motors",
       "first_seen": "2026-11-20T04:12:50.934535+00:00",
@@ -11253,11 +11262,6 @@
       "company": "LG Electronics",
       "first_seen": "2026-09-03T16:54:32.660528+00:00",
       "title": "Product Planning Program Manager"
-    },
-    "b3706e64d0148d50": {
-      "company": "LexisNexis Risk Solutions",
-      "first_seen": "2026-08-31T22:23:38.257373+00:00",
-      "title": "Software Engineer New Grad - Risk Solutions Technology Graduate Program"
     },
     "b39d25d7f2034f93": {
       "company": "OVHcloud",
@@ -14530,6 +14534,13 @@
       "title": "Applied Science Intern - Information & Knowledge Management",
       "url": "https://amazon.jobs/en/jobs/10564585/2027-summer-applied-science-internship-information-knowledge-management-machine-learning-united-states-phd-student-science-recruiting"
     },
+    "e40977ab44244a2a": {
+      "company": "TikTok",
+      "first_seen": "2026-11-30T01:11:22.485780+00:00",
+      "silent": true,
+      "title": "Software Engineer Project Intern - Model Infrastructure",
+      "url": "https://lifeattiktok.com/search/7624284785283746053"
+    },
     "e40f39e91feabdee": {
       "company": "RTX",
       "first_seen": "2026-10-20T18:09:02.321672+00:00",
@@ -15053,11 +15064,6 @@
       "first_seen": "2026-10-20T18:09:02.321672+00:00",
       "title": "Software Engineer Intern, Security/Government"
     },
-    "eb89a31e7a2da296": {
-      "company": "Intel",
-      "first_seen": "2026-08-31T22:23:38.257373+00:00",
-      "title": "RTL Design Engineer"
-    },
     "eb916f095babd70e": {
       "company": "Meta",
       "first_seen": "2026-11-12T11:51:45.625509+00:00",
@@ -15569,6 +15575,13 @@
       "silent": true,
       "title": "Machine Learning Engineer Intern",
       "url": "https://lifeattiktok.com/search/7668379675467761925"
+    },
+    "f24246367fe39e27": {
+      "company": "State Street",
+      "first_seen": "2026-11-30T01:11:22.485780+00:00",
+      "silent": true,
+      "title": "AI Engineering Intern - Full-time Internship - Jan - June 2027",
+      "url": "https://statestreet.wd1.myworkdayjobs.com/en-US/global/job/Cambridge-Massachusetts/AI-Engineering-Intern---Full-time-Internship--Jan---June-2027-_R-801273"
     },
     "f25bd62e84dee72c": {
       "company": "Motorola Solutions",
