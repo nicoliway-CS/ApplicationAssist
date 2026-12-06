@@ -1,6 +1,6 @@
 {
   "bootstrapped": true,
-  "last_checked": "2026-12-05T21:35:16.996797+00:00",
+  "last_checked": "2026-12-06T02:44:12.624599+00:00",
   "last_day_separator": "2026-12-05",
   "postings": {
     "00090a90034254b0": {
@@ -9,6 +9,12 @@
       "silent": true,
       "title": "Automated Driving Advanced Development Intern - Machine Learning Research",
       "url": "https://jobs.lever.co/tri/da4b4832-36e7-4703-9841-c319efd6d495/apply"
+    },
+    "004767e8dcff186b": {
+      "company": "NVIDIA",
+      "first_seen": "2026-12-06T02:44:12.624599+00:00",
+      "title": "Agentic AI Engineer Intern - Summer 2027",
+      "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/US-CA-Santa-Clara/Agentic-AI-Engineer-Intern---Summer-2027_JR2028524"
     },
     "00481fcbf2e9cf0b": {
       "company": "TikTok",
@@ -2380,6 +2386,13 @@
       "first_seen": "2026-12-03T11:58:55.876152+00:00",
       "title": "Summer 2027 Site Reliability Engineering - Supply Chain Technology Internship",
       "url": "https://tmobile.wd1.myworkdayjobs.com/en-US/external/job/Atlanta-Georgia/Summer-2027-Site-Reliability-Engineering--Supply-Chain-Technology-Internship_REQ384368"
+    },
+    "3042d71da24fc410": {
+      "company": "Lockheed Martin",
+      "first_seen": "2026-12-06T02:44:12.624599+00:00",
+      "silent": true,
+      "title": "AI Research Engineer Intern",
+      "url": "https://lockheedmartin.eightfold.ai/careers/job/996477477483"
     },
     "308d05543ef5ad7d": {
       "company": "Boeing",
@@ -5120,6 +5133,12 @@
       "first_seen": "2026-11-30T23:04:05.414080+00:00",
       "title": "Software Engineer Intern",
       "url": "https://go.vansh.nyc/1MJ"
+    },
+    "615494f102246813": {
+      "company": "KLA",
+      "first_seen": "2026-12-06T02:44:12.624599+00:00",
+      "title": "Software Engineer Intern",
+      "url": "https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/Software-Engineering-Intern_2643462"
     },
     "61848e27e00687cb": {
       "company": "Tesla",
