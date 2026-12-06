@@ -1,7 +1,7 @@
 {
   "bootstrapped": true,
-  "last_checked": "2026-12-06T10:56:42.700854+00:00",
-  "last_day_separator": "2026-12-05",
+  "last_checked": "2026-12-06T19:06:43.330300+00:00",
+  "last_day_separator": "2026-12-06",
   "postings": {
     "00090a90034254b0": {
       "company": "Toyota Research Institute",
@@ -10250,6 +10250,12 @@
       "silent": true,
       "title": "Digital Design Engineer Intern",
       "url": "https://analogdevices.wd1.myworkdayjobs.com/External/job/US-NC-Durham/Digital-Design-Engineer-Intern_R265298"
+    },
+    "bfd4dcbdaf9e6d7e": {
+      "company": "Intel",
+      "first_seen": "2026-12-06T19:06:43.330300+00:00",
+      "title": "GPU Compiler Engineer Intern",
+      "url": "https://intel.wd1.myworkdayjobs.com/en-us/external/job/US-Oregon-Hillsboro/GPU-Compiler-Engineering-Intern_JR0287517"
     },
     "bff215e6a87e7a09": {
       "company": "Northrop Grumman",
