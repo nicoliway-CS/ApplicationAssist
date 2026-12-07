@@ -1,6 +1,6 @@
 {
   "bootstrapped": true,
-  "last_checked": "2026-12-07T09:50:30.463470+00:00",
+  "last_checked": "2026-12-07T23:25:42.647150+00:00",
   "last_day_separator": "2026-12-07",
   "postings": {
     "00090a90034254b0": {
@@ -2381,6 +2381,12 @@
       "silent": true,
       "title": "Part time Software Engineer Co-op - Remote",
       "url": "https://globalhr.wd5.myworkdayjobs.com/en-US/rec_rtx_ext_gateway/job/US-TX-RICHARDSON-C17--1717-Cityline-Dr--CITYLINE-C17/Software-Engineer-Co-op--Remote-_01883545"
+    },
+    "3039cc08711e91aa": {
+      "company": "Microsoft",
+      "first_seen": "2026-12-07T23:25:42.647150+00:00",
+      "title": "Software Engineer Intern - CoreAI",
+      "url": "https://apply.careers.microsoft.com/careers/job/1970393557114913"
     },
     "30409338932137df": {
       "company": "T-Mobile",
@@ -7867,6 +7873,12 @@
       "title": "Research Scientist Intern",
       "url": "https://metacareers.com/jobs/2690374264750493"
     },
+    "93c4d2492e9d5069": {
+      "company": "KLA",
+      "first_seen": "2026-12-07T23:25:42.647150+00:00",
+      "title": "AI and Machine Learning Engineering Intern, Multiple Teams",
+      "url": "https://go.vansh.nyc/1U0"
+    },
     "93d7573a47e1bf67": {
       "company": "Meta",
       "first_seen": "2026-11-12T11:51:45.625509+00:00",
@@ -7954,11 +7966,6 @@
       "company": "TikTok",
       "first_seen": "2026-10-15T00:59:50.597975+00:00",
       "title": "Machine Learning Engineer Intern - E-Commerce Recommendation Video"
-    },
-    "95208bcdcb403b26": {
-      "company": "RTX",
-      "first_seen": "2026-09-08T10:08:20.856012+00:00",
-      "title": "Software Engineer Intern - Summer 2027"
     },
     "95387d873b82ddea": {
       "company": "State Street",
@@ -8387,6 +8394,12 @@
       "silent": true,
       "title": "Machine Learning Software Engineer Intern - Summer 2027",
       "url": "https://ats.rippling.com/rippling/jobs/f9de04c3-e2c5-41f9-8e46-a0684707f89d"
+    },
+    "9ca2b850b05f291e": {
+      "company": "KLA",
+      "first_seen": "2026-12-07T23:25:42.647150+00:00",
+      "title": "AI and Machine Learning Engineering Intern - Multiple Teams",
+      "url": "https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/AI-ML-Engineering-Intern---Model-Evaluation--Scalability---Agentic-AI_2641389"
     },
     "9cb900a984fbeaed": {
       "company": "Analog Devices",
@@ -9324,11 +9337,6 @@
       "silent": true,
       "title": "Software Engineering Intern, Circuit Simulation Infrastructure",
       "url": "https://go.vansh.nyc/1EP"
-    },
-    "adc2f6fa297b6c82": {
-      "company": "RTX",
-      "first_seen": "2026-09-08T10:08:20.856012+00:00",
-      "title": "Software Engineer Intern"
     },
     "adee1afc66baa935": {
       "company": "Samsung",
@@ -11132,11 +11140,6 @@
       "title": "Research Scientist Intern - AI Agents for Autonomous Laboratories",
       "url": "https://metacareers.com/jobs/29481973694788756"
     },
-    "cdb11b0d4ced4057": {
-      "company": "Motorola",
-      "first_seen": "2026-09-08T18:09:03.138583+00:00",
-      "title": "Software Engineer Intern"
-    },
     "cdde9095e820b87f": {
       "company": "L3Harris Technologies",
       "first_seen": "2026-09-10T14:40:35.740310+00:00",
@@ -12726,6 +12729,12 @@
       "title": "Machine Learning Research Intern",
       "url": "https://job-boards.eu.greenhouse.io/imc/jobs/4907430101"
     },
+    "e87447a798936400": {
+      "company": "Pinterest",
+      "first_seen": "2026-12-07T23:25:42.647150+00:00",
+      "title": "Software Engineer Intern, AI Enablement",
+      "url": "https://go.vansh.nyc/1U7"
+    },
     "e88dcb83c53643d9": {
       "company": "Microsoft",
       "first_seen": "2026-11-12T11:51:45.625509+00:00",
@@ -13087,11 +13096,6 @@
       "silent": true,
       "title": "Deep Learning Intern - Deep Learning Applications and Algorithms - Deep Learning Frameworks and Libraries",
       "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/NVIDIA-2027-Internships--Deep-Learning_JR2023497-1"
-    },
-    "ef184a7be8103a45": {
-      "company": "Micron Technology",
-      "first_seen": "2026-09-08T10:08:20.856012+00:00",
-      "title": "Software Engineer Intern - Mask Technology Center"
     },
     "ef1dd264f6567b4d": {
       "company": "ASML",
