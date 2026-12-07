@@ -1,6 +1,6 @@
 {
   "bootstrapped": true,
-  "last_checked": "2026-12-06T19:06:43.330300+00:00",
+  "last_checked": "2026-12-07T01:10:37.752335+00:00",
   "last_day_separator": "2026-12-06",
   "postings": {
     "00090a90034254b0": {
@@ -651,11 +651,6 @@
       "silent": true,
       "title": "Technology and AI Intern",
       "url": "https://go.vansh.nyc/1gz"
-    },
-    "0bfe00a47361252c": {
-      "company": "NXP Semiconductors",
-      "first_seen": "2026-09-07T22:08:31.642331+00:00",
-      "title": "AI/ML ASIC Design and Implementation Automation Intern - Summer 2027"
     },
     "0c2549142b07387d": {
       "company": "TikTok",
@@ -5582,11 +5577,6 @@
       "title": "Agentic AI Engineering Intern",
       "url": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Burlington-Massachusetts/Agentic-AI-Engineering--Technology-Intern---Full-time-Internship--Jan---June-2027-_R-801282"
     },
-    "68b0f41900c33b39": {
-      "company": "NXP Semiconductors",
-      "first_seen": "2026-09-07T22:08:31.642331+00:00",
-      "title": "Digital Design Intern"
-    },
     "68b7a906cbb3485a": {
       "company": "Intel",
       "first_seen": "2026-11-12T11:51:45.625509+00:00",
@@ -6776,11 +6766,6 @@
       "title": "Machine Learning and Artificial Intelligence Undergraduate Intern",
       "url": "https://jobs.apple.com/en-us/details/200664780"
     },
-    "7e799ffd85616855": {
-      "company": "NXP Semiconductors",
-      "first_seen": "2026-09-07T22:08:31.642331+00:00",
-      "title": "Embedded Machine Learning & Radar Processing Intern - Summer 2027"
-    },
     "7e7de4c21cccc937": {
       "company": "RTX",
       "first_seen": "2026-10-28T19:55:36.857547+00:00",
@@ -6892,6 +6877,12 @@
       "silent": true,
       "title": "Research Scientist Intern - Multimodal Sensing & On-Device Perception - Global Frontier Tech Recruitment Program",
       "url": "https://jobs.bytedance.com/en/position/7629209876845398277/detail"
+    },
+    "81f8acee4fab444d": {
+      "company": "KLA",
+      "first_seen": "2026-12-07T01:10:37.752335+00:00",
+      "title": "Software Engineering Intern",
+      "url": "https://kla.wd1.myworkdayjobs.com/en-US/ur/job/Milpitas-CA/Software-Engineering-Intern_2643462"
     },
     "8211dedbdcb3e8e7": {
       "company": "Uber",
@@ -10667,6 +10658,12 @@
       "title": "Machine Learning Engineer Intern - E-Commerce Recommendation Live- 2027 Summer",
       "url": "https://lifeattiktok.com/search/7694360097210861829"
     },
+    "c72e434d79260d4e": {
+      "company": "Rockwell Automation",
+      "first_seen": "2026-12-07T01:10:37.752335+00:00",
+      "title": "Co-op - Embedded Software Engineer - Jun - Dec 2027",
+      "url": "https://rockwellautomation.wd1.myworkdayjobs.com/en-US/external_rockwell_automation/job/United-States-of-America-Mayfield-Heights/Spring-2027-Co-op--Embedded-Software-Engineer--January-2027---August-2027-_R26-3473-1"
+    },
     "c73a35eabbcb5bea": {
       "company": "Texas Instruments",
       "first_seen": "2026-11-14T01:42:41.887788+00:00",
@@ -11702,11 +11699,6 @@
       "title": "Machine Learning Engineer Intern - Tiktok-Data-Search-Search Quality",
       "url": "https://lifeattiktok.com/search/7667690418804902149"
     },
-    "d7f65aeb5cc3f2bc": {
-      "company": "NXP Semiconductors",
-      "first_seen": "2026-09-07T22:08:31.642331+00:00",
-      "title": "Design for Test Engineer Intern - Summer 2027"
-    },
     "d7f9116047355669": {
       "company": "Analog Devices",
       "first_seen": "2026-11-19T16:59:59.702170+00:00",
@@ -11775,11 +11767,6 @@
       "company": "Honeywell",
       "first_seen": "2026-09-17T23:09:39.530982+00:00",
       "title": "Software Engineer Co-op"
-    },
-    "d8dbacc9a977f091": {
-      "company": "NXP Semiconductors",
-      "first_seen": "2026-09-07T22:08:31.642331+00:00",
-      "title": "Digital Design Intern - Spring 2027"
     },
     "d8e49ac68a804d4d": {
       "company": "Intel",
