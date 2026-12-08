@@ -1,6 +1,6 @@
 {
   "bootstrapped": true,
-  "last_checked": "2026-12-08T08:27:42.013145+00:00",
+  "last_checked": "2026-12-08T20:46:30.712169+00:00",
   "last_day_separator": "2026-12-08",
   "postings": {
     "00090a90034254b0": {
@@ -155,6 +155,12 @@
       "first_seen": "2026-11-14T01:42:41.887788+00:00",
       "title": "Research Scientist Intern - Diffractive Optics",
       "url": "https://metacareers.com/jobs/1158829233342350"
+    },
+    "027d49a9ab941b95": {
+      "company": "Waymo",
+      "first_seen": "2026-12-08T20:46:30.712169+00:00",
+      "title": "Machine Learning Engineer Intern",
+      "url": "https://go.vansh.nyc/1Vb"
     },
     "028a33ae252beba2": {
       "company": "Hewlett Packard Enterprise",
@@ -5939,11 +5945,6 @@
       "title": "Perception Intern - Multiple Teams",
       "url": "https://careers.withwaymo.com/jobs?gh_jid=8227411"
     },
-    "6f74a8d9cdbe12a0": {
-      "company": "Applied Materials",
-      "first_seen": "2026-09-09T15:59:13.086876+00:00",
-      "title": "Electrical Engineer Co-op"
-    },
     "6f8147d3aa8be115": {
       "company": "Coinbase",
       "first_seen": "2026-11-26T23:07:38.585465+00:00",
@@ -6887,6 +6888,12 @@
       "company": "Tesla",
       "first_seen": "2026-09-18T06:44:43.489893+00:00",
       "title": "Internship - System Integration & Test Automation Engineer - Energy Engineering - Winter/Spring 2027"
+    },
+    "81eb109f62831025": {
+      "company": "Lucid Motors",
+      "first_seen": "2026-12-08T20:46:30.712169+00:00",
+      "title": "IT AI Engineering Intern",
+      "url": "https://go.vansh.nyc/1V4"
     },
     "81f186e3579222fa": {
       "company": "ByteDance",
@@ -11051,6 +11058,13 @@
       "first_seen": "2026-11-26T23:07:38.585465+00:00",
       "title": "Software Engineering Intern - Circuit Simulation",
       "url": "https://cadence.wd1.myworkdayjobs.com/en-US/external_careers/job/AUSTIN/Software-Engineering-Intern---Circuit-Simulation_R57251-1"
+    },
+    "cc711a5d75265519": {
+      "company": "RTX",
+      "first_seen": "2026-12-08T20:46:30.712169+00:00",
+      "silent": true,
+      "title": "Software Engineer Co-op",
+      "url": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-IA-CEDAR-RAPIDS-182--1100-Cimmie-Ave-Ne--BLDG-182/Software-Engineer-Co-op--Summer-Fall-2027----Onsite_01871347"
     },
     "cc789df555116453": {
       "company": "Meta",
