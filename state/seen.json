@@ -1,6 +1,6 @@
 {
   "bootstrapped": true,
-  "last_checked": "2026-12-16T07:31:34.922506+00:00",
+  "last_checked": "2026-12-16T18:19:29.114070+00:00",
   "last_day_separator": "2026-12-16",
   "postings": {
     "00090a90034254b0": {
@@ -131,6 +131,12 @@
       "company": "General Dynamics Mission Systems",
       "first_seen": "2026-11-10T21:29:16.870523+00:00",
       "title": "Systems and Software Development Intern"
+    },
+    "0207221718946a0a": {
+      "company": "Lockheed Martin",
+      "first_seen": "2026-12-16T18:19:29.114070+00:00",
+      "title": "Data Engineer Intern",
+      "url": "https://go.vansh.nyc/22C"
     },
     "023b261fb46d7efc": {
       "company": "Samsung Semiconductor",
@@ -2805,6 +2811,13 @@
       "first_seen": "2026-12-01T11:43:45.417081+00:00",
       "title": "Research Scientist Intern - Multimodal Agentic Post-Training",
       "url": "https://metacareers.com/jobs/4748097332169551"
+    },
+    "3663d778c9d321ee": {
+      "company": "General Dynamics Mission Systems",
+      "first_seen": "2026-12-16T18:19:29.114070+00:00",
+      "silent": true,
+      "title": "Software Engineer Intern",
+      "url": "https://careers-gdms.icims.com/jobs/74993/job?mobile=true&needsRedirect=false"
     },
     "36beef4be2893895": {
       "company": "T-Mobile",
@@ -5943,6 +5956,12 @@
       "title": "Software Engineer Intern",
       "url": "https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/119718"
     },
+    "6a5824d7debad503": {
+      "company": "TikTok",
+      "first_seen": "2026-12-16T18:19:29.114070+00:00",
+      "title": "Software Engineer Intern, Video-on-Demand Algorithm",
+      "url": "https://go.vansh.nyc/22F"
+    },
     "6a6d29c93172ac36": {
       "company": "TikTok",
       "first_seen": "2026-11-12T11:51:45.625509+00:00",
@@ -9059,6 +9078,12 @@
       "company": "General Dynamics Mission Systems",
       "first_seen": "2026-11-05T13:33:06.335688+00:00",
       "title": "Software Engineer for Crypto & Cross Domain Solutions Intern"
+    },
+    "a112ba06cf245d37": {
+      "company": "T-Mobile",
+      "first_seen": "2026-12-16T18:19:29.114070+00:00",
+      "title": "AI Engineering Intern",
+      "url": "https://tmobile.wd1.myworkdayjobs.com/External/job/Overland-Park-Kansas/Summer-2027-AI-Engineering-Intern_REQ385419"
     },
     "a11354cce704dde6": {
       "company": "General Dynamics Mission Systems",
@@ -12458,6 +12483,13 @@
       "silent": true,
       "title": "Machine Learning Engineer Intern - Search",
       "url": "https://lifeattiktok.com/search/7668396597746862341"
+    },
+    "daf2e27682fa435f": {
+      "company": "General Dynamics Mission Systems",
+      "first_seen": "2026-12-16T18:19:29.114070+00:00",
+      "silent": true,
+      "title": "Enterprise Software Asset Management Data Quality Intern",
+      "url": "https://go.vansh.nyc/22G"
     },
     "daf776b3fe5e0c24": {
       "company": "Rivian",
