@@ -1,6 +1,6 @@
 {
   "bootstrapped": true,
-  "last_checked": "2026-12-18T13:59:28.269406+00:00",
+  "last_checked": "2026-12-18T18:45:00.886377+00:00",
   "last_day_separator": "2026-12-18",
   "postings": {
     "00090a90034254b0": {
@@ -558,6 +558,12 @@
       "title": "Machine Learning Intern",
       "url": "https://epicgames.com/careers/jobs/6138134004?gh_jid=6138134004"
     },
+    "09d0c88c677aa9db": {
+      "company": "General Motors",
+      "first_seen": "2026-12-18T18:45:00.886377+00:00",
+      "title": "2027 Intern - Product Management - Vehicle Autonomy - MS or MBA",
+      "url": "https://generalmotors.wd5.myworkdayjobs.com/en-US/careers_gm/job/Sunnyvale-California-United-States-of-America/XMLNAME-2027-Intern---Product-Management--Vehicle-Autonomy--MS-or-MBA-_JR-202622449"
+    },
     "09d55874271caf61": {
       "company": "Shield AI",
       "first_seen": "2026-10-28T07:35:04.162936+00:00",
@@ -929,11 +935,6 @@
       "first_seen": "2026-09-30T01:40:31.474875+00:00",
       "title": "Software Engineer Intern - Summer 2027"
     },
-    "1125dc210aa18623": {
-      "company": "Axiom Space",
-      "first_seen": "2026-09-19T14:52:45.360734+00:00",
-      "title": "Software Engineer Intern"
-    },
     "1139ce30226c76b0": {
       "company": "KLA",
       "first_seen": "2026-11-01T01:34:13.231577+00:00",
@@ -1200,6 +1201,12 @@
       "company": "Apple",
       "first_seen": "2026-10-26T17:42:12.939246+00:00",
       "title": "Software Engineering Intern, AI-Assisted Baseband Debugging Evaluation"
+    },
+    "15fe1c74f2673038": {
+      "company": "Boston Dynamics",
+      "first_seen": "2026-12-18T18:45:00.886377+00:00",
+      "title": "Software Intern - Multiple Teams",
+      "url": "https://bostondynamics.wd1.myworkdayjobs.com/Boston_Dynamics/job/Waltham-Office-POST/Software-Intern--AI-ML---Logistics-Robotics--Atlas-Team_R3546-1"
     },
     "160b26aa59201f22": {
       "company": "Bose",
@@ -1847,6 +1854,12 @@
       "silent": true,
       "title": "Generative AI based Imaging and Video R&D Intern",
       "url": "https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8927216002"
+    },
+    "2271dd21471047a5": {
+      "company": "Northrop Grumman",
+      "first_seen": "2026-12-18T18:45:00.886377+00:00",
+      "title": "2027 S/W Embedded Engineering Intern - Buffalo NY",
+      "url": "https://ngc.wd1.myworkdayjobs.com/en-US/northrop_grumman_external_site/job/United-States-New-York-Buffalo/XMLNAME-2027-S-W-Embedded-Engineering-Intern---Buffalo-NY_R10264765"
     },
     "22b56a15452c2592": {
       "company": "Amazon",
@@ -4100,6 +4113,12 @@
       "title": "Applied Scientist Intern - Reinforcement Learning & Optimization - Machine Learning",
       "url": "https://amazon.jobs/en/jobs/10564597/2027-applied-science-internship-reinforcement-learning-optimization-machine-learning-united-states-phd-student-science-recruiting"
     },
+    "4d6cf864f70dc29c": {
+      "company": "Motorola Solutions",
+      "first_seen": "2026-12-18T18:45:00.886377+00:00",
+      "title": "Android Platform Software Engineering Intern - Summer 2027",
+      "url": "https://motorolasolutions.wd5.myworkdayjobs.com/en-US/careers/job/Plantation-FL/Android-Platform-Software-Engineering-Intern---Summer-2027_R68365"
+    },
     "4d911069dddfc854": {
       "company": "RTX",
       "first_seen": "2026-10-21T05:25:54.136307+00:00",
@@ -6227,6 +6246,12 @@
       "title": "Cloud Software Engineer Intern",
       "url": "https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26008995"
     },
+    "6d5b5e079e473ac7": {
+      "company": "Honeywell",
+      "first_seen": "2026-12-18T18:45:00.886377+00:00",
+      "title": "Full Stack Software Engineer Co-op - Masters - Atlanta - GA",
+      "url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/159306"
+    },
     "6d61f93a0762f5de": {
       "company": "Saronic",
       "first_seen": "2026-11-26T23:07:38.585465+00:00",
@@ -6240,6 +6265,12 @@
       "silent": true,
       "title": "Software Engineer Intern",
       "url": "https://jobs.ea.com/en_US/careers/JobDetail/Software-Engineer-Intern/216262"
+    },
+    "6dbed353b3d7090d": {
+      "company": "Motorola Solutions",
+      "first_seen": "2026-12-18T18:45:00.886377+00:00",
+      "title": "Intern - Applications Engineer I - Software - Spring 2027",
+      "url": "https://motorolasolutions.wd5.myworkdayjobs.com/en-US/careers/job/Los-Angeles-CA/Intern---Applications-Engineer-I---Software--Spring-2027-_R71752"
     },
     "6e2398e9a7838d66": {
       "company": "Meta",
@@ -9644,6 +9675,12 @@
       "first_seen": "2026-11-11T01:31:20.242746+00:00",
       "title": "Software Engineer Embedded Systems I Intern"
     },
+    "a81bba5accfd5422": {
+      "company": "Raytheon",
+      "first_seen": "2026-12-18T18:45:00.886377+00:00",
+      "title": "Software Engineering Intern - Summer 2027",
+      "url": "https://globalhr.wd5.myworkdayjobs.com/en-US/rec_rtx_ext_gateway/job/US-IA-CEDAR-RAPIDS-121--350-Collins-Rd-NE--BLDG-121/Software-Engineering-Intern--Summer-2027-_01888146-1"
+    },
     "a823cf683ed9c4bc": {
       "company": "Tesla",
       "first_seen": "2026-11-19T07:53:18.273727+00:00",
@@ -10607,6 +10644,12 @@
       "company": "RTX",
       "first_seen": "2026-11-04T03:28:38.519551+00:00",
       "title": "Software Engineer Intern"
+    },
+    "b9536d838dd2c476": {
+      "company": "Raytheon",
+      "first_seen": "2026-12-18T18:45:00.886377+00:00",
+      "title": "Networking and Machine Learning Research Intern - Onsite",
+      "url": "https://globalhr.wd5.myworkdayjobs.com/en-US/rec_rtx_ext_gateway/job/US-MA-CAMBRIDGE-BBN06--10--50-Moulton-St--MOULTON-B6/Networking-and-Machine-Learning-Research-Intern--Onsite-_01892566"
     },
     "b97dcbf6f3e12ed1": {
       "company": "RTX",
