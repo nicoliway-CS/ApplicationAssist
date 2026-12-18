@@ -1,6 +1,6 @@
 {
   "bootstrapped": true,
-  "last_checked": "2026-12-18T07:14:50.487712+00:00",
+  "last_checked": "2026-12-18T13:59:28.269406+00:00",
   "last_day_separator": "2026-12-18",
   "postings": {
     "00090a90034254b0": {
@@ -3131,6 +3131,12 @@
       "title": "Software Engineering Intern - iOS - Summer 2027",
       "url": "https://boards.greenhouse.io/robinhood/jobs/8417735?gh_jid=8417735&t=gh_src%3D"
     },
+    "3cf75e11e06e5861": {
+      "company": "Northrop Grumman",
+      "first_seen": "2026-12-18T13:59:28.269406+00:00",
+      "title": "Embedded Software Engineer Intern",
+      "url": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-New-York-Buffalo/XMLNAME-2027-S-W-Embedded-Engineering-Intern---Buffalo-NY_R10264765"
+    },
     "3cffa315a0acca2d": {
       "company": "Shield AI",
       "first_seen": "2026-11-06T01:12:12.333728+00:00",
@@ -3649,6 +3655,12 @@
       "silent": true,
       "title": "Maritime Software Development Intern - Maritime Software Development - Ocean Systems and Engineering",
       "url": "https://careers.jhuapl.edu/jobs/60820?icims=1&lang=en-us"
+    },
+    "46f74b9e302df288": {
+      "company": "Northrop Grumman",
+      "first_seen": "2026-12-18T13:59:28.269406+00:00",
+      "title": "Embedded Software Engineer Intern",
+      "url": "https://go.vansh.nyc/24E"
     },
     "4712b9a3af3c3218": {
       "company": "Rivian",
@@ -13402,6 +13414,12 @@
       "title": "Product/Test Engineer Intern - Atd",
       "url": "https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25016016"
     },
+    "e6fab260df6cfa2e": {
+      "company": "Northrop Grumman",
+      "first_seen": "2026-12-18T13:59:28.269406+00:00",
+      "title": "Software Digital Engineering Intern",
+      "url": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-New-York-Buffalo/XMLNAME-2027-S-W-Digital-Intern---Buffalo-NY_R10264805"
+    },
     "e713cf64bbbf6744": {
       "company": "General Dynamics Mission Systems",
       "first_seen": "2026-12-16T07:31:34.922506+00:00",
@@ -14717,6 +14735,13 @@
       "silent": true,
       "title": "Software Engineer Intern",
       "url": "https://apply.careers.microsoft.com/careers/job/1970393556983221"
+    },
+    "f970378604cb0a97": {
+      "company": "General Motors",
+      "first_seen": "2026-12-18T13:59:28.269406+00:00",
+      "silent": true,
+      "title": "Machine Learning Intern - Autonomous Vehicles - Software Validation",
+      "url": "https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Sunnyvale-California-United-States-of-America/XMLNAME-2027-Summer-Intern---Machine-Learning-Intern--Autonomous-Vehicles--Software-Validation--PhD-_JR-202621649"
     },
     "f9ab595d71908ca9": {
       "company": "xAI",
