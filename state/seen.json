@@ -1,6 +1,6 @@
 {
   "bootstrapped": true,
-  "last_checked": "2026-12-18T18:45:00.886377+00:00",
+  "last_checked": "2026-12-18T22:28:42.916647+00:00",
   "last_day_separator": "2026-12-18",
   "postings": {
     "00090a90034254b0": {
@@ -1980,6 +1980,12 @@
       "company": "TikTok",
       "first_seen": "2026-10-23T13:03:57.276469+00:00",
       "title": "Software Engineer Project Intern - Lead Ads"
+    },
+    "24c89c462cb64844": {
+      "company": "Micron Technology",
+      "first_seen": "2026-12-18T22:28:42.916647+00:00",
+      "title": "SSD Firmware Intern",
+      "url": "https://micron.wd1.myworkdayjobs.com/External/job/San-Jose-CA/Intern---SSD-Firmware_JR120703"
     },
     "24ff4a2bc1a73ce9": {
       "company": "Northrop Grumman",
@@ -8847,6 +8853,12 @@
       "title": "Silicon Engineer Intern/Co-op",
       "url": "https://boards.greenhouse.io/spacex/jobs/8621763002"
     },
+    "99a08f1358f32843": {
+      "company": "Boston Dynamics",
+      "first_seen": "2026-12-18T22:28:42.916647+00:00",
+      "title": "Software Engineer Intern - Multiple Teams",
+      "url": "https://bostondynamics.wd1.myworkdayjobs.com/Boston_Dynamics/job/Waltham-Office-POST/Software-Intern--Controls---Logistics-Robotics--Stretch-Team_R3549"
+    },
     "99c775fb0ec6b9c7": {
       "company": "Waymo",
       "first_seen": "2026-09-26T00:18:58.053590+00:00",
@@ -11430,6 +11442,12 @@
       "silent": true,
       "title": "Software Test Engineer Intern",
       "url": "https://go.vansh.nyc/11g"
+    },
+    "c797dc2b599f6a57": {
+      "company": "Boston Dynamics",
+      "first_seen": "2026-12-18T22:28:42.916647+00:00",
+      "title": "Software Intern, Multiple Teams",
+      "url": "https://go.vansh.nyc/252"
     },
     "c79ae83b1e8f1743": {
       "company": "Samsung",
