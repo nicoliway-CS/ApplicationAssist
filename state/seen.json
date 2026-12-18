@@ -1,6 +1,6 @@
 {
   "bootstrapped": true,
-  "last_checked": "2026-12-17T22:28:30.564353+00:00",
+  "last_checked": "2026-12-18T01:41:03.028330+00:00",
   "last_day_separator": "2026-12-17",
   "postings": {
     "00090a90034254b0": {
@@ -2997,11 +2997,6 @@
       "title": "AI Software Engineer Intern",
       "url": "https://go.vansh.nyc/JA"
     },
-    "39fa6e3d1ee28c12": {
-      "company": "Micron Technology",
-      "first_seen": "2026-09-18T23:40:19.202391+00:00",
-      "title": "ASIC Digital Design Intern"
-    },
     "3a0be5dffc69f7d5": {
       "company": "Meta",
       "first_seen": "2026-11-21T02:06:07.264563+00:00",
@@ -3914,6 +3909,12 @@
       "silent": true,
       "title": "Embedded Firmware Co-op - Amazon Robotics - Spring 2027",
       "url": "https://amazon.jobs/jobs/10573570/apply"
+    },
+    "4b1e54e5443cb0db": {
+      "company": "Meta",
+      "first_seen": "2026-12-18T01:41:03.028330+00:00",
+      "title": "Research Scientist Intern - Multimodal Sensor Foundation Models",
+      "url": "https://metacareers.com/jobs/1559676779328422"
     },
     "4b3521cbc25d8af8": {
       "company": "Garmin",
@@ -5065,6 +5066,12 @@
       "silent": true,
       "title": "Software Intern",
       "url": "https://go.vansh.nyc/Zl"
+    },
+    "5af979a5d41b23a3": {
+      "company": "State Street",
+      "first_seen": "2026-12-18T01:41:03.028330+00:00",
+      "title": "Software Engineering Intern - Full-time Internship - Jan - June 2027",
+      "url": "https://statestreet.wd1.myworkdayjobs.com/en-US/global/job/Quincy-Massachusetts/Software-Engineering-Intern---Full-time-Internship--Jan---June-2027-_R-801237"
     },
     "5b31d3206a9c625e": {
       "company": "NetApp",
@@ -6286,6 +6293,13 @@
       "first_seen": "2026-12-04T07:44:51.666645+00:00",
       "title": "Research Scientist Intern - Robotics Sim-to-Real Learning",
       "url": "https://metacareers.com/jobs/2080894872740181"
+    },
+    "6f1ec45b4948292e": {
+      "company": "T-Mobile",
+      "first_seen": "2026-12-18T01:41:03.028330+00:00",
+      "silent": true,
+      "title": "Summer 2027 Software Engineering Internship",
+      "url": "https://tmobile.wd1.myworkdayjobs.com/en-US/external/job/Frisco-Texas/Summer-2027-Software-Engineering-Internship_REQ384375"
     },
     "6f1fd6fb2e370fb5": {
       "company": "KLA",
