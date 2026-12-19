@@ -1,6 +1,6 @@
 {
   "bootstrapped": true,
-  "last_checked": "2026-12-19T06:55:48.548882+00:00",
+  "last_checked": "2026-12-19T12:58:04.121677+00:00",
   "last_day_separator": "2026-12-19",
   "postings": {
     "00090a90034254b0": {
@@ -2427,11 +2427,6 @@
       "first_seen": "2026-11-26T23:07:38.585465+00:00",
       "title": "Software Verification Engineer Intern, AV/AI Platform",
       "url": "https://go.vansh.nyc/1Ir"
-    },
-    "2dbe0ed028655462": {
-      "company": "RTX",
-      "first_seen": "2026-09-20T07:08:55.845196+00:00",
-      "title": "Software Engineer Intern"
     },
     "2ddacf16e376ac40": {
       "company": "ByteDance",
@@ -14676,6 +14671,12 @@
       "silent": true,
       "title": "Software Systems Validation Intern - Summer 2027",
       "url": "https://zipline.com/open-roles/7894335003?gh_jid=7894335003"
+    },
+    "f6a5b3fb46a4a0b9": {
+      "company": "Tesla",
+      "first_seen": "2026-12-19T12:58:04.121677+00:00",
+      "title": "Data Engineer Intern - Fleet Data, Self-Driving",
+      "url": "https://tesla.com/careers/search/job/293527"
     },
     "f6da051639dd92fb": {
       "company": "Tesla",
