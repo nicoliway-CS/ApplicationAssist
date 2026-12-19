@@ -1,6 +1,6 @@
 {
   "bootstrapped": true,
-  "last_checked": "2026-12-19T20:28:42.652898+00:00",
+  "last_checked": "2026-12-19T23:23:01.869710+00:00",
   "last_day_separator": "2026-12-19",
   "postings": {
     "00090a90034254b0": {
@@ -10757,6 +10757,13 @@
       "company": "Amazon",
       "first_seen": "2026-10-30T23:19:27.145902+00:00",
       "title": "Software Engineer Intern - Machine Learning/Automated Reasoning"
+    },
+    "ba4ca3ea8b553b0d": {
+      "company": "Hudson River Trading",
+      "first_seen": "2026-12-19T23:23:01.869710+00:00",
+      "silent": true,
+      "title": "Software Engineer Intern, C++ or Python",
+      "url": "https://go.vansh.nyc/25Z"
     },
     "ba55d7c526f0ad43": {
       "company": "TikTok",
