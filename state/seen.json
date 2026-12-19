@@ -1,7 +1,7 @@
 {
   "bootstrapped": true,
-  "last_checked": "2026-12-19T01:34:26.817735+00:00",
-  "last_day_separator": "2026-12-18",
+  "last_checked": "2026-12-19T06:55:48.548882+00:00",
+  "last_day_separator": "2026-12-19",
   "postings": {
     "00090a90034254b0": {
       "company": "Toyota Research Institute",
@@ -12082,6 +12082,12 @@
       "silent": true,
       "title": "Site Reliability Engineer Intern, Global SRE",
       "url": "https://go.vansh.nyc/RR"
+    },
+    "cf6e6853fdaf6443": {
+      "company": "Uber",
+      "first_seen": "2026-12-19T06:55:48.548882+00:00",
+      "title": "Software Engineer Intern",
+      "url": "https://iaziqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/306243"
     },
     "cf76da9d25919f47": {
       "company": "KLA",
