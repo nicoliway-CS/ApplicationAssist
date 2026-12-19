@@ -1,6 +1,6 @@
 {
   "bootstrapped": true,
-  "last_checked": "2026-12-18T22:28:42.916647+00:00",
+  "last_checked": "2026-12-19T01:34:26.817735+00:00",
   "last_day_separator": "2026-12-18",
   "postings": {
     "00090a90034254b0": {
@@ -1908,6 +1908,12 @@
       "title": "Data Engineer Intern - Data Platfrom TikTok BP - 2027 Summer",
       "url": "https://lifeattiktok.com/search/7681783406632782085"
     },
+    "233881096d109a13": {
+      "company": "Cisco",
+      "first_seen": "2026-12-19T01:34:26.817735+00:00",
+      "title": "Software Engineer Full Stack / Backend 1 Intern",
+      "url": "https://cisco.wd5.myworkdayjobs.com/cisco_careers/job/San-Jose-California-US/Software-Engineer-Full-Stack---Backend-I--Intern----United-States_2025924"
+    },
     "2385722ec3c9e58c": {
       "company": "RTX",
       "first_seen": "2026-11-30T23:04:05.414080+00:00",
@@ -2554,6 +2560,12 @@
       "silent": true,
       "title": "DevOps Intern",
       "url": "https://go.vansh.nyc/K1"
+    },
+    "302a7be8a3f82b86": {
+      "company": "Tesla",
+      "first_seen": "2026-12-19T01:34:26.817735+00:00",
+      "title": "Software Engineer Intern - Robotaxi Experience",
+      "url": "https://tesla.com/careers/search/job/293427"
     },
     "302ba98c9f1a96f1": {
       "company": "Raytheon",
@@ -3687,6 +3699,12 @@
       "silent": true,
       "title": "Software Engineering Intern - Embedded Software - Spring 2027 Co-op",
       "url": "https://us-careers-rivian.icims.com/jobs/33832/job"
+    },
+    "473ba772994af059": {
+      "company": "Tesla",
+      "first_seen": "2026-12-19T01:34:26.817735+00:00",
+      "title": "Software Engineer Intern - Vehicle UI Development",
+      "url": "https://tesla.com/careers/search/job/283995"
     },
     "4758381238b3e126": {
       "company": "General Dynamics Mission Systems",
@@ -5042,6 +5060,12 @@
       "company": "General Dynamics Mission Systems",
       "first_seen": "2026-11-05T13:33:06.335688+00:00",
       "title": "Software Engineer Intern"
+    },
+    "59e9b6fb3a7c0b99": {
+      "company": "Virtu Financial",
+      "first_seen": "2026-12-19T01:34:26.817735+00:00",
+      "title": "Site Reliability Engineer Intern",
+      "url": "https://go.vansh.nyc/25r"
     },
     "5a1928afd7f91c45": {
       "company": "Hewlett Packard Enterprise",
@@ -7178,6 +7202,12 @@
       "title": "GPU/AI Application System Software Engineer Intern - System Technologies and Engineering",
       "url": "https://jobs.bytedance.com/en/position/7668464504736876853/detail"
     },
+    "7c51f90e6dfd4908": {
+      "company": "Tesla",
+      "first_seen": "2026-12-19T01:34:26.817735+00:00",
+      "title": "Software Integration Engineer Intern",
+      "url": "https://tesla.com/careers/search/job/292366"
+    },
     "7c5458d90c6d5248": {
       "company": "Snowflake",
       "first_seen": "2026-09-25T02:02:29.781333+00:00",
@@ -8961,6 +8991,12 @@
       "title": "Research Intern - Machine Learning and Statistics",
       "url": "https://apply.careers.microsoft.com/careers/job/1970393557040502"
     },
+    "9baaadfbc6b69b17": {
+      "company": "Tesla",
+      "first_seen": "2026-12-19T01:34:26.817735+00:00",
+      "title": "Computer Vision Engineer Intern - Cell Qualification",
+      "url": "https://tesla.com/careers/search/job/293236"
+    },
     "9baf67e1a1b3328d": {
       "company": "Micron Technology",
       "first_seen": "2026-12-16T07:31:34.922506+00:00",
@@ -9025,6 +9061,12 @@
       "first_seen": "2026-12-07T23:25:42.647150+00:00",
       "title": "AI and Machine Learning Engineering Intern - Multiple Teams",
       "url": "https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/AI-ML-Engineering-Intern---Model-Evaluation--Scalability---Agentic-AI_2641389"
+    },
+    "9cb00b307b9bb34e": {
+      "company": "Tesla",
+      "first_seen": "2026-12-19T01:34:26.817735+00:00",
+      "title": "Software Engineer Intern - Linux Update Systems",
+      "url": "https://tesla.com/careers/search/job/293388"
     },
     "9cb900a984fbeaed": {
       "company": "Analog Devices",
@@ -9330,6 +9372,12 @@
       "silent": true,
       "title": "2027 Summer/Fall Co-op - AGS Software Engineering - Onsite",
       "url": "https://globalhr.wd5.myworkdayjobs.com/en-US/rec_rtx_ext_gateway/job/US-IA-CEDAR-RAPIDS-131--5450-C-Ave-NE--BLDG-131/XMLNAME-2027-Summer-Fall-Co-op--AGS-Software-Engineering--Onsite-_01871646"
+    },
+    "a2920f3bc7a2cffb": {
+      "company": "Amazon",
+      "first_seen": "2026-12-19T01:34:26.817735+00:00",
+      "title": "Junior Software Development Engineer Intern",
+      "url": "https://amazon.jobs/en/jobs/10628392/jr-software-development-engineer-tempe-az-jr-developer-program"
     },
     "a2f5852de4f824b1": {
       "company": "Atlassian",
@@ -9762,6 +9810,12 @@
       "company": "RTX",
       "first_seen": "2026-10-26T17:42:12.939246+00:00",
       "title": "Electrical Engineer Intern"
+    },
+    "a9170807c2239ac3": {
+      "company": "KLA",
+      "first_seen": "2026-12-19T01:34:26.817735+00:00",
+      "title": "AI/ML Software Engineer - Intern",
+      "url": "https://kla.wd1.myworkdayjobs.com/en-US/search/job/Ann-Arbor-MI/AI-ML-Software-Engineer---Intern_2641701-1"
     },
     "a93c9ddd55ac28ad": {
       "company": "Snowflake",
@@ -10327,6 +10381,12 @@
       "silent": true,
       "title": "Software Engineer Intern, Mobile Developer Experience",
       "url": "https://go.vansh.nyc/1QK"
+    },
+    "b2b57f6261addabb": {
+      "company": "Amazon",
+      "first_seen": "2026-12-19T01:34:26.817735+00:00",
+      "title": "Junior Software Development Engineer Intern - Jr. Developer Program",
+      "url": "https://amazon.jobs/en/jobs/10629594/jr-software-development-engineer-sunnyvale-ca-jr-developer-program"
     },
     "b31e99ee72e61440": {
       "company": "ByteDance",
@@ -14883,6 +14943,12 @@
       "title": "Software Engineering Intern - AIML Platform - HP IQ",
       "url": "https://hp.wd5.myworkdayjobs.com/en-US/externalcareersite/job/San-Francisco-California-United-States-of-America/Software-Engineering-Intern--AIML-Platform---HP-IQ_UNI4800-1"
     },
+    "fbb3f883733d6570": {
+      "company": "Lockheed Martin",
+      "first_seen": "2026-12-19T01:34:26.817735+00:00",
+      "title": "Software Engineer Intern, Cyber",
+      "url": "https://go.vansh.nyc/25k"
+    },
     "fbb71e3bffa3e83e": {
       "company": "T-Mobile",
       "first_seen": "2026-11-26T23:07:38.585465+00:00",
@@ -14912,6 +14978,12 @@
       "silent": true,
       "title": "Summer 2027 - Software Engineer Intern",
       "url": "https://jobs.lever.co/shieldai/8c850c75-081d-4d09-bebf-096379a93010"
+    },
+    "fc6287073031f6df": {
+      "company": "Amazon",
+      "first_seen": "2026-12-19T01:34:26.817735+00:00",
+      "title": "Junior Software Development Engineer Intern - Junior Developer Program",
+      "url": "https://amazon.jobs/en/jobs/10633686/jr-software-development-engineer-detroit-mi-jr-developer-program"
     },
     "fc8f4b36e0ab7afb": {
       "company": "Waymo",
@@ -15114,6 +15186,13 @@
       "first_seen": "2026-11-21T02:06:07.264563+00:00",
       "title": "ASIC Verification Engineer Intern",
       "url": "https://go.vansh.nyc/1F9"
+    },
+    "ffb6b0c1098c9c86": {
+      "company": "T-Mobile",
+      "first_seen": "2026-12-19T01:34:26.817735+00:00",
+      "silent": true,
+      "title": "Summer 2027 AI Engineering Internship",
+      "url": "https://tmobile.wd1.myworkdayjobs.com/en-US/external/job/Bellevue-Washington/Summer-2027-AI-Engineering-Internship_REQ384737"
     },
     "ffbaf9a02eaca011": {
       "company": "Applied Materials",
