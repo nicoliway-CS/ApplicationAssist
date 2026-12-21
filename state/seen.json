@@ -1,6 +1,6 @@
 {
   "bootstrapped": true,
-  "last_checked": "2026-12-21T00:55:21.320135+00:00",
+  "last_checked": "2026-12-21T06:55:23.779112+00:00",
   "last_day_separator": "2026-12-19",
   "postings": {
     "00090a90034254b0": {
@@ -611,11 +611,6 @@
       "first_seen": "2026-09-29T18:55:33.089992+00:00",
       "title": "Electrical Engineer Intern"
     },
-    "0af41bdc6903eb77": {
-      "company": "Tesla",
-      "first_seen": "2026-09-22T06:54:05.494840+00:00",
-      "title": "Reliability Test Engineer Intern - Energy Engineering"
-    },
     "0afedf7440f7294c": {
       "company": "Keysight Technologies",
       "first_seen": "2026-11-26T23:07:38.585465+00:00",
@@ -629,11 +624,6 @@
       "silent": true,
       "title": "Embedded Engineer - Summer 2027 Intern - US Person Required",
       "url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/155561"
-    },
-    "0b1a10900cdccdf7": {
-      "company": "Tesla",
-      "first_seen": "2026-09-22T06:54:05.494840+00:00",
-      "title": "Firmware Integration Engineer Intern - Factory Firmware"
     },
     "0b266587db396556": {
       "company": "Skydio",
@@ -1663,11 +1653,6 @@
       "title": "Research Intern - Machine Perception for Input and Interaction",
       "url": "https://metacareers.com/jobs/2621256928341063"
     },
-    "1fcf1a8d11da5da3": {
-      "company": "Rivian",
-      "first_seen": "2026-09-22T06:54:05.494840+00:00",
-      "title": "Software Engineer Co-op Intern - Enterprise Applications"
-    },
     "1fd4ad72b3d13762": {
       "company": "Amazon",
       "first_seen": "2026-12-04T16:26:53.877215+00:00",
@@ -1688,11 +1673,6 @@
       "silent": true,
       "title": "Machine Learning Engineer Intern - E-Commerce Supply Chain & Logistics-LLM/Agent - PhD",
       "url": "https://lifeattiktok.com/search/7675845333947812149"
-    },
-    "2003604e83d6b9f4": {
-      "company": "Rivian",
-      "first_seen": "2026-09-22T06:54:05.494840+00:00",
-      "title": "Software Engineer Intern Co-op - Design Automation"
     },
     "200a5d028594d2ac": {
       "company": "Texas Instruments",
@@ -3638,11 +3618,6 @@
       "title": "Machine Learning Intern - Generative World Models & Controllable Simulation",
       "url": "https://careers.withwaymo.com/jobs?gh_jid=8351210"
     },
-    "4678f72d99504544": {
-      "company": "Marvell",
-      "first_seen": "2026-09-22T01:17:47.319675+00:00",
-      "title": "Digital IC Design Intern"
-    },
     "467f50865e04f351": {
       "company": "KLA",
       "first_seen": "2026-10-29T16:28:30.906862+00:00",
@@ -4462,11 +4437,6 @@
       "silent": true,
       "title": "Applied Science PhD Intern",
       "url": "https://apply.careers.microsoft.com/careers/job/1970393557050154"
-    },
-    "516ccc492c51e936": {
-      "company": "Rivian",
-      "first_seen": "2026-09-22T06:54:05.494840+00:00",
-      "title": "Software Engineer Intern Co-op - Product Lifecycle Management"
     },
     "5174191961b37362": {
       "company": "Samsung",
@@ -6608,11 +6578,6 @@
       "title": "Applied Scientist Intern - Multiple Teams",
       "url": "https://lifeattiktok.com/search/7633670871815670069"
     },
-    "71f08a14d51376c7": {
-      "company": "Tesla",
-      "first_seen": "2026-09-22T06:54:05.494840+00:00",
-      "title": "Residential Energy Device Software Engineer Intern - Energy Engineering"
-    },
     "720113e182e9a2a0": {
       "company": "Anduril",
       "first_seen": "2026-11-14T19:52:34.095573+00:00",
@@ -7178,11 +7143,6 @@
       "title": "Machine Learning Engineer Intern - Search Ads",
       "url": "https://lifeattiktok.com/search/7669698648817305909"
     },
-    "7bcc73e82d47e6ff": {
-      "company": "Marvell",
-      "first_seen": "2026-09-22T01:17:47.319675+00:00",
-      "title": "Digital IC Design Intern - MS - Multiple Teams"
-    },
     "7bda4af4d7855ddd": {
       "company": "TikTok",
       "first_seen": "2026-11-12T11:51:45.625509+00:00",
@@ -7730,11 +7690,6 @@
       "first_seen": "2026-10-20T03:16:53.489074+00:00",
       "title": "Hardware Engineering Design Intern"
     },
-    "86cd02594cd91235": {
-      "company": "Tesla",
-      "first_seen": "2026-09-22T06:54:05.494840+00:00",
-      "title": "Power Electronics Firmware Engineer Intern"
-    },
     "86df2b4fb25cf271": {
       "company": "Tesla",
       "first_seen": "2026-10-18T11:47:49.123719+00:00",
@@ -7898,11 +7853,6 @@
       "silent": true,
       "title": "Infotainment Software Intern",
       "url": "https://lucidmotors.com/careers/search/5290921007?gh_jid=5290921007"
-    },
-    "895bf9e9a93e6706": {
-      "company": "RTX",
-      "first_seen": "2026-09-22T01:17:47.319675+00:00",
-      "title": "Software Engineer Intern"
     },
     "896053a0b06237bb": {
       "company": "Zillow",
@@ -9364,11 +9314,6 @@
       "title": "Multi-Cloud CDN Scheduling Platform Engineer Intern - CDN Platform",
       "url": "https://jobs.bytedance.com/en/position/7673636205233490181/detail"
     },
-    "a16e10b352ce4ae6": {
-      "company": "Waymo",
-      "first_seen": "2026-09-22T06:54:05.494840+00:00",
-      "title": "Software Engineer Intern - Simulation Evaluation ML Model"
-    },
     "a172aec24a717cd4": {
       "company": "NVIDIA",
       "first_seen": "2026-11-17T19:38:48.801475+00:00",
@@ -10722,11 +10667,6 @@
       "first_seen": "2026-10-06T09:28:51.267550+00:00",
       "title": "Software Engineer Intern"
     },
-    "b92990eaae1f42eb": {
-      "company": "Rivian",
-      "first_seen": "2026-09-22T06:54:05.494840+00:00",
-      "title": "Software Engineer Co-op Intern - Product Development Portal"
-    },
     "b94c2d964236e78e": {
       "company": "RTX",
       "first_seen": "2026-11-04T03:28:38.519551+00:00",
@@ -10806,11 +10746,6 @@
       "silent": true,
       "title": "Data Engineer Internship - 2027 - US",
       "url": "https://amazon.jobs/jobs/10553907/apply"
-    },
-    "badcb8c4639f6941": {
-      "company": "Marvell",
-      "first_seen": "2026-09-22T01:17:47.319675+00:00",
-      "title": "Digital IC Design Intern - BS"
     },
     "bafa2ce1a43478cd": {
       "company": "Aurora Innovation",
@@ -11187,11 +11122,6 @@
       "company": "KLA",
       "first_seen": "2026-10-23T17:59:03.236376+00:00",
       "title": "Software Engineering Intern, AI/ML for Diagnostics & Calibration"
-    },
-    "c1800f18d49f9f18": {
-      "company": "Waymo",
-      "first_seen": "2026-09-22T06:54:05.494840+00:00",
-      "title": "Embedded Intern - Software Engineer"
     },
     "c1aeb69356aa647f": {
       "company": "Northrop Grumman",
@@ -13437,11 +13367,6 @@
       "company": "Marvell",
       "first_seen": "2026-10-02T01:07:12.919422+00:00",
       "title": "Firmware Engineer Intern - MS - Summer 2027"
-    },
-    "e53d5c5cb06f03e8": {
-      "company": "Waymo",
-      "first_seen": "2026-09-22T06:54:05.494840+00:00",
-      "title": "Software Engineer Intern - MS/PhD - Simulation"
     },
     "e55246ef0ff26bab": {
       "company": "Samsung Research America",
