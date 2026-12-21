@@ -1,6 +1,6 @@
 {
   "bootstrapped": true,
-  "last_checked": "2026-12-20T21:55:12.104168+00:00",
+  "last_checked": "2026-12-21T00:55:21.320135+00:00",
   "last_day_separator": "2026-12-19",
   "postings": {
     "00090a90034254b0": {
@@ -1848,11 +1848,6 @@
       "company": "General Dynamics Mission Systems",
       "first_seen": "2026-11-05T13:33:06.335688+00:00",
       "title": "Software Engineer Intern"
-    },
-    "220077a1cd2ff010": {
-      "company": "Cadence Design Systems",
-      "first_seen": "2026-09-21T22:52:21.617438+00:00",
-      "title": "Software Engineering Intern"
     },
     "2217d854c09d56ec": {
       "company": "TikTok",
