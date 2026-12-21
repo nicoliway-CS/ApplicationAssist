@@ -1,7 +1,7 @@
 {
   "bootstrapped": true,
-  "last_checked": "2026-12-21T16:40:22.413845+00:00",
-  "last_day_separator": "2026-12-19",
+  "last_checked": "2026-12-21T23:16:28.903513+00:00",
+  "last_day_separator": "2026-12-21",
   "postings": {
     "00090a90034254b0": {
       "company": "Toyota Research Institute",
@@ -2094,6 +2094,12 @@
       "title": "Hardware-Assisted Verification & Agentic AI Intern",
       "url": "https://synopsys.avature.net/careers/JobDetail/20029"
     },
+    "2704d9076b0c156d": {
+      "company": "ASML",
+      "first_seen": "2026-12-21T23:16:28.903513+00:00",
+      "title": "Software Engineer Intern",
+      "url": "https://asml.wd3.myworkdayjobs.com/asmlext1/job/Wilton-CT-USA/Internship---Software-Engineer_J-00362361"
+    },
     "271b5ea708163368": {
       "company": "NVIDIA",
       "first_seen": "2026-11-28T04:45:52.870978+00:00",
@@ -2821,11 +2827,6 @@
       "first_seen": "2026-12-17T00:23:13.939109+00:00",
       "title": "Applied Physics ML Research Intern - Summer 2027",
       "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/US-CA-Santa-Clara/Applied-Physics-ML-Research-Intern---Summer-2027_JR2031239"
-    },
-    "3589c9dae7476bd2": {
-      "company": "RTX",
-      "first_seen": "2026-09-22T17:22:42.501530+00:00",
-      "title": "Software Engineer Intern"
     },
     "3592e17bdda1a88f": {
       "company": "Jump Trading",
@@ -5759,6 +5760,12 @@
       "title": "Software Engineer Intern",
       "url": "https://go.vansh.nyc/1M4"
     },
+    "64eb59e3bd11c46c": {
+      "company": "Tesla",
+      "first_seen": "2026-12-21T23:16:28.903513+00:00",
+      "title": "Embedded Software Engineer Intern",
+      "url": "https://tesla.com/careers/search/job/293546"
+    },
     "6515d05a05749f8b": {
       "company": "Toyota Research Institute",
       "first_seen": "2026-11-26T23:07:38.585465+00:00",
@@ -6341,6 +6348,12 @@
       "silent": true,
       "title": "Software Developer/Engineering Intern",
       "url": "https://rockwellautomation.wd1.myworkdayjobs.com/External_Rockwell_Automation/job/Mequon-Wisconsin-United-States/Intern--Software-Developer-Engineering_R26-8666-2"
+    },
+    "6ed302e074e71c83": {
+      "company": "State Street",
+      "first_seen": "2026-12-21T23:16:28.903513+00:00",
+      "title": "Software Engineer Intern, AI Engineering Technology",
+      "url": "https://go.vansh.nyc/272"
     },
     "6edd7922679c56e9": {
       "company": "Armadin",
@@ -9988,6 +10001,12 @@
       "company": "General Dynamics Mission Systems",
       "first_seen": "2026-11-10T00:53:42.586891+00:00",
       "title": "Software Engineer Intern"
+    },
+    "abffd1b3a4986e59": {
+      "company": "GEICO",
+      "first_seen": "2026-12-21T23:16:28.903513+00:00",
+      "title": "AI Applied Research & Machine Learning Intern",
+      "url": "https://geico.wd1.myworkdayjobs.com/en-US/External/job/Palo-Alto-CA/AI-Applied-Research---Machine-Learning-Internship--PhD-_R0067025"
     },
     "ac1d68f189ccde3b": {
       "company": "Applied Materials",
@@ -14142,6 +14161,12 @@
       "silent": true,
       "title": "Embedded Systems Co-Op",
       "url": "https://analogdevices.wd1.myworkdayjobs.com/en-US/external/job/US-MA-Boston/Embedded-Systems-Co-Op_R267689"
+    },
+    "f0afb0434df8956a": {
+      "company": "State Street",
+      "first_seen": "2026-12-21T23:16:28.903513+00:00",
+      "title": "Software Engineer/AI Engineering Technology Intern",
+      "url": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Boston-Massachusetts/Software-Engineer-AI-Engineering--Technology-Intern---Full-time-Internship--Jan---June-2027-_R-802460"
     },
     "f0b0b452d088182d": {
       "company": "Motorola Solutions",
