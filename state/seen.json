@@ -1,6 +1,6 @@
 {
   "bootstrapped": true,
-  "last_checked": "2026-12-21T06:55:23.779112+00:00",
+  "last_checked": "2026-12-21T16:40:22.413845+00:00",
   "last_day_separator": "2026-12-19",
   "postings": {
     "00090a90034254b0": {
@@ -610,6 +610,13 @@
       "company": "RTX",
       "first_seen": "2026-09-29T18:55:33.089992+00:00",
       "title": "Electrical Engineer Intern"
+    },
+    "0af41bdc6903eb77": {
+      "company": "Tesla",
+      "first_seen": "2026-12-21T16:40:22.413845+00:00",
+      "silent": true,
+      "title": "Reliability Test Engineer Intern - Energy Engineering",
+      "url": "https://tesla.com/careers/search/job/284278"
     },
     "0afedf7440f7294c": {
       "company": "Keysight Technologies",
@@ -1652,6 +1659,13 @@
       "first_seen": "2026-12-16T07:31:34.922506+00:00",
       "title": "Research Intern - Machine Perception for Input and Interaction",
       "url": "https://metacareers.com/jobs/2621256928341063"
+    },
+    "1fcf1a8d11da5da3": {
+      "company": "Rivian",
+      "first_seen": "2026-12-21T16:40:22.413845+00:00",
+      "silent": true,
+      "title": "Software Engineer Co-op Intern - Enterprise Applications",
+      "url": "https://careers.rivian.com/jobs/33804?icims=1"
     },
     "1fd4ad72b3d13762": {
       "company": "Amazon",
@@ -4438,6 +4452,13 @@
       "title": "Applied Science PhD Intern",
       "url": "https://apply.careers.microsoft.com/careers/job/1970393557050154"
     },
+    "516ccc492c51e936": {
+      "company": "Rivian",
+      "first_seen": "2026-12-21T16:40:22.413845+00:00",
+      "silent": true,
+      "title": "Software Engineer Intern Co-op - Product Lifecycle Management",
+      "url": "https://careers.rivian.com/jobs/33746?icims=1"
+    },
     "5174191961b37362": {
       "company": "Samsung",
       "first_seen": "2026-11-14T01:42:41.887788+00:00",
@@ -4532,11 +4553,6 @@
       "first_seen": "2026-12-13T00:36:57.659211+00:00",
       "title": "Audio Machine Learning Research Intern - Summer 2027",
       "url": "https://boseallaboutme.wd503.myworkdayjobs.com/en-US/bose_careers/job/US-MA---Framingham/Audio-Machine-Learning-Research-Intern---Summer-2027_R29446"
-    },
-    "52ed74fb3b0e51a9": {
-      "company": "Northrop Grumman",
-      "first_seen": "2026-09-22T12:08:50.955745+00:00",
-      "title": "Software Engineer Intern - Navigation Intelligence and Connectivity Division"
     },
     "52ef177f6c055cc3": {
       "company": "Hewlett Packard Enterprise",
@@ -6577,6 +6593,13 @@
       "silent": true,
       "title": "Applied Scientist Intern - Multiple Teams",
       "url": "https://lifeattiktok.com/search/7633670871815670069"
+    },
+    "71f08a14d51376c7": {
+      "company": "Tesla",
+      "first_seen": "2026-12-21T16:40:22.413845+00:00",
+      "silent": true,
+      "title": "Residential Energy Device Software Engineer Intern - Energy Engineering",
+      "url": "https://tesla.com/careers/search/job/284275"
     },
     "720113e182e9a2a0": {
       "company": "Anduril",
