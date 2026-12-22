@@ -1,6 +1,6 @@
 {
   "bootstrapped": true,
-  "last_checked": "2026-12-21T23:16:28.903513+00:00",
+  "last_checked": "2026-12-22T03:58:21.725277+00:00",
   "last_day_separator": "2026-12-21",
   "postings": {
     "00090a90034254b0": {
@@ -1145,6 +1145,12 @@
       "silent": true,
       "title": "Intern - IT Software Engineer",
       "url": "https://micron.wd1.myworkdayjobs.com/en-US/external/job/Boise-ID---Main-Site/Intern---IT-Software-Engineer_JR113941"
+    },
+    "14f31c95ba223a85": {
+      "company": "Bosch",
+      "first_seen": "2026-12-22T03:58:21.725277+00:00",
+      "title": "Foundation Models Intern, AI/ML",
+      "url": "https://go.vansh.nyc/27h"
     },
     "151dc783da8d6bc3": {
       "company": "Hewlett Packard Enterprise",
@@ -3159,6 +3165,12 @@
       "first_seen": "2026-12-03T11:58:55.876152+00:00",
       "title": "Software Engineering Intern - iOS - Summer 2027",
       "url": "https://boards.greenhouse.io/robinhood/jobs/8417735?gh_jid=8417735&t=gh_src%3D"
+    },
+    "3caddf4795f5f362": {
+      "company": "Tesla",
+      "first_seen": "2026-12-22T03:58:21.725277+00:00",
+      "title": "Software Engineer Intern - Integration Tools",
+      "url": "https://tesla.com/careers/search/job/293543"
     },
     "3cf75e11e06e5861": {
       "company": "Northrop Grumman",
@@ -6417,11 +6429,6 @@
       "title": "Software Engineering - Summer 2027 Internships",
       "url": "https://us-careers-rivian.icims.com/jobs/34303/job"
     },
-    "6fc7027673d1c4c3": {
-      "company": "TikTok",
-      "first_seen": "2026-09-22T23:19:00.992887+00:00",
-      "title": "Data Engineer Intern - Data Platform - TikTok BP"
-    },
     "6fdb3f533a44996b": {
       "company": "NVIDIA",
       "first_seen": "2026-12-16T07:31:34.922506+00:00",
@@ -6899,11 +6906,6 @@
       "company": "Amazon",
       "first_seen": "2026-10-23T02:06:28.612340+00:00",
       "title": "Junior Software Development Engineer Intern - Jr. Developer Program"
-    },
-    "771f7b58eae1a7e0": {
-      "company": "Rippling",
-      "first_seen": "2026-09-22T23:19:00.992887+00:00",
-      "title": "Software Engineer Intern - Backend Focused"
     },
     "772c598cdbb1196a": {
       "company": "Motorola Solutions",
@@ -7858,6 +7860,12 @@
       "title": "Software Engineer Intern",
       "url": "https://go.vansh.nyc/225"
     },
+    "8893d22235d1ad06": {
+      "company": "Cisco",
+      "first_seen": "2026-12-22T03:58:21.725277+00:00",
+      "title": "Site Reliability Engineer I Intern",
+      "url": "https://go.vansh.nyc/27g"
+    },
     "88bb3491d60e1f3a": {
       "company": "Rivian",
       "first_seen": "2026-11-12T11:51:45.625509+00:00",
@@ -7992,11 +8000,6 @@
       "company": "General Dynamics Mission Systems",
       "first_seen": "2026-11-10T00:53:42.586891+00:00",
       "title": "FPGA Engineer Intern"
-    },
-    "8b88c2dc904f9d6f": {
-      "company": "Rippling",
-      "first_seen": "2026-09-22T23:19:00.992887+00:00",
-      "title": "Full Stack Software Engineer Intern"
     },
     "8b8b16255734128a": {
       "company": "KLA",
@@ -9251,6 +9254,13 @@
       "title": "Business Operations Innovation Intern - Software and Services Operations - 2027",
       "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/US-CA-Santa-Clara/Business-Operations-Innovation-Intern--Software-and-Services-Operations---2027_JR2029794"
     },
+    "9fee1d5f777bc68d": {
+      "company": "KLA Corporation",
+      "first_seen": "2026-12-22T03:58:21.725277+00:00",
+      "silent": true,
+      "title": "Software Intern",
+      "url": "https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/Software-Intern_2642700"
+    },
     "9ffb98883cf4586e": {
       "company": "TikTok",
       "first_seen": "2026-10-09T06:50:52.657002+00:00",
@@ -9895,11 +9905,6 @@
       "company": "Hewlett Packard Enterprise",
       "first_seen": "2026-10-08T06:43:41.074868+00:00",
       "title": "Hardware Engineer Intern"
-    },
-    "aab61771387c31a1": {
-      "company": "RTX",
-      "first_seen": "2026-09-22T23:19:00.992887+00:00",
-      "title": "Operations Software Engineering Intern - Summer 2027"
     },
     "aae88ee8a677fe5d": {
       "company": "Metaphor",
@@ -12035,6 +12040,12 @@
       "company": "RTX",
       "first_seen": "2026-10-08T00:29:21.849064+00:00",
       "title": "Electrical Engineer Intern"
+    },
+    "ce3af123b261988a": {
+      "company": "Bosch Home Comfort",
+      "first_seen": "2026-12-22T03:58:21.725277+00:00",
+      "title": "AI/ML: Foundation Models Intern",
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168328399"
     },
     "cea35fb0d40e051e": {
       "company": "Sierra",
