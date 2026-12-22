@@ -1,6 +1,6 @@
 {
   "bootstrapped": true,
-  "last_checked": "2026-12-22T18:03:05.025613+00:00",
+  "last_checked": "2026-12-22T22:57:34.096176+00:00",
   "last_day_separator": "2026-12-22",
   "postings": {
     "00090a90034254b0": {
@@ -295,6 +295,12 @@
       "title": "Machine Learning Engineer Intern - E-Commerce Recommendation/Search Alliance",
       "url": "https://lifeattiktok.com/search/7670247810111768837"
     },
+    "051e42f040644e67": {
+      "company": "Cisco",
+      "first_seen": "2026-12-22T22:57:34.096176+00:00",
+      "title": "Site Reliability Engineer I - Intern - United States",
+      "url": "https://cisco.wd5.myworkdayjobs.com/en-US/cisco_careers/job/RTP-North-Carolina-US/Site-Reliability-Engineer-I--Intern----United-States_2029867"
+    },
     "055985b83cf06def": {
       "company": "Pinterest",
       "first_seen": "2026-11-26T23:07:38.585465+00:00",
@@ -536,6 +542,12 @@
       "company": "Rocket Lab USA",
       "first_seen": "2026-10-03T23:24:00.383199+00:00",
       "title": "Electrical Engineering Intern"
+    },
+    "0975df57ff7f5190": {
+      "company": "KLA",
+      "first_seen": "2026-12-22T22:57:34.096176+00:00",
+      "title": "Software Intern",
+      "url": "https://kla.wd1.myworkdayjobs.com/en-US/ur/job/Milpitas-CA/Software-Intern_2642700"
     },
     "099ffce697b076cb": {
       "company": "Figure",
@@ -3440,6 +3452,12 @@
       "title": "DSP/ML Research Engineer Co-op - Spring 2027",
       "url": "https://boseallaboutme.wd503.myworkdayjobs.com/en-US/bose_careers/job/US-MA---Framingham/DSP-ML-Research-Engineer-Co-op---Spring-2027_R29370"
     },
+    "424b8b1d6b3006e6": {
+      "company": "NVIDIA",
+      "first_seen": "2026-12-22T22:57:34.096176+00:00",
+      "title": "Technical Marketing Engineer Intern - Physical AI",
+      "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Technical-Marketing-Engineer-Intern--Physical-AI---Summer-2027_JR2031675"
+    },
     "427dd0b771afbafe": {
       "company": "Amazon",
       "first_seen": "2026-11-14T01:42:41.887788+00:00",
@@ -4281,6 +4299,12 @@
       "first_seen": "2026-12-16T07:31:34.922506+00:00",
       "title": "Intern - AI Software Engineering - June-August 2027",
       "url": "https://rockwellautomation.wd1.myworkdayjobs.com/en-US/external_rockwell_automation/job/Mayfield-Heights-Ohio-United-States/Intern--AI-Software-Engineering--June-August-2027-_R26-6980-1"
+    },
+    "4f0fe9f0f7c422c9": {
+      "company": "Waymo",
+      "first_seen": "2026-12-22T22:57:34.096176+00:00",
+      "title": "Machine Learning Intern",
+      "url": "https://careers.withwaymo.com/jobs?gh_jid=8508232"
     },
     "4f134aa200c8fa79": {
       "company": "Waymo",
@@ -7631,6 +7655,12 @@
       "title": "Systems and Software Development Intern",
       "url": "https://careers-gdms.icims.com/jobs/76099/systems-and-software-development-intern/job"
     },
+    "84ec8ebf888fcbf5": {
+      "company": "ASML",
+      "first_seen": "2026-12-22T22:57:34.096176+00:00",
+      "title": "Internship - Software Engineer",
+      "url": "https://asml.wd3.myworkdayjobs.com/en-US/asmlext1/job/Wilton-CT-USA/Internship---Software-Engineer_J-00362361"
+    },
     "85102b1b7a843c1a": {
       "company": "Amazon",
       "first_seen": "2026-10-23T17:59:03.236376+00:00",
@@ -8748,6 +8778,12 @@
       "silent": true,
       "title": "Software Engineering Intern - Applications - Summer 2027",
       "url": "https://jobs.ashbyhq.com/rivianvw.tech/7cc3dd48-631f-45ec-ae95-46c7cf05b160"
+    },
+    "96f9213deff467e1": {
+      "company": "State Street",
+      "first_seen": "2026-12-22T22:57:34.096176+00:00",
+      "title": "Software Engineer/AI Engineering - Technology Intern - Full-time Internship - Jan - June 2027",
+      "url": "https://statestreet.wd1.myworkdayjobs.com/en-US/global/job/Boston-Massachusetts/Software-Engineer-AI-Engineering--Technology-Intern---Full-time-Internship--Jan---June-2027-_R-802460"
     },
     "97378ffe1e42012b": {
       "company": "Skydio",
@@ -14359,6 +14395,12 @@
       "first_seen": "2026-11-03T02:41:37.555656+00:00",
       "title": "Software Engineer Cybersecurity Services Intern"
     },
+    "f2b8a8cef1006e94": {
+      "company": "Meta",
+      "first_seen": "2026-12-22T22:57:34.096176+00:00",
+      "title": "Research Scientist Intern - Soft Materials",
+      "url": "https://metacareers.com/jobs/1086502401129423"
+    },
     "f2bffe18df853eee": {
       "company": "Rivian",
       "first_seen": "2026-12-11T01:32:46.617202+00:00",
@@ -14612,6 +14654,13 @@
       "company": "RTX",
       "first_seen": "2026-10-12T19:26:02.245149+00:00",
       "title": "Software Engineer Intern"
+    },
+    "f528a4e8a165d24c": {
+      "company": "Lockheed Martin",
+      "first_seen": "2026-12-22T22:57:34.096176+00:00",
+      "silent": true,
+      "title": "Computer Vision Summer Intern",
+      "url": "https://lockheedmartin.eightfold.ai/careers/job/996478412396"
     },
     "f5406131f23cdf5f": {
       "company": "T-Mobile",
