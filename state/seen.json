@@ -1,7 +1,7 @@
 {
   "bootstrapped": true,
-  "last_checked": "2026-12-22T11:18:26.755753+00:00",
-  "last_day_separator": "2026-12-21",
+  "last_checked": "2026-12-22T18:03:05.025613+00:00",
+  "last_day_separator": "2026-12-22",
   "postings": {
     "00090a90034254b0": {
       "company": "Toyota Research Institute",
@@ -493,6 +493,12 @@
       "company": "Texas Instruments",
       "first_seen": "2026-10-20T18:09:02.321672+00:00",
       "title": "Software Engineer Intern - Compiler"
+    },
+    "089f5ec7c6ca9462": {
+      "company": "Bosch Home Comfort",
+      "first_seen": "2026-12-22T18:03:05.025613+00:00",
+      "title": "Software Engineer Intern - Agentic AI Platform",
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168532854"
     },
     "08c7089c2c538f26": {
       "company": "ASML",
@@ -11786,6 +11792,13 @@
       "silent": true,
       "title": "Test Automation Engineering Intern",
       "url": "https://careers-gdms.icims.com/jobs/88072/job?mobile=true&needsRedirect=false"
+    },
+    "cb6023ba87ea5da4": {
+      "company": "KLA Corporation",
+      "first_seen": "2026-12-22T18:03:05.025613+00:00",
+      "silent": true,
+      "title": "Software Engineering Intern - C++ - Unix",
+      "url": "https://kla.wd1.myworkdayjobs.com/search/job/Milpitas-CA/Software-Engineering-Intern--C----Unix-_2641325-1"
     },
     "cb83bcaef679fea5": {
       "company": "Jane Street",
