@@ -1,6 +1,6 @@
 {
   "bootstrapped": true,
-  "last_checked": "2026-12-23T03:12:12.861428+00:00",
+  "last_checked": "2026-12-23T10:08:27.004405+00:00",
   "last_day_separator": "2026-12-22",
   "postings": {
     "00090a90034254b0": {
@@ -4037,11 +4037,6 @@
       "title": "R&D Software Engineer QA DevOps Intern",
       "url": "https://go.vansh.nyc/Re"
     },
-    "4bcc1d95e7e40daf": {
-      "company": "Tesla",
-      "first_seen": "2026-09-24T06:49:59.458693+00:00",
-      "title": "Solar Hardware Engineer Intern - PV Cell - Energy Engineering"
-    },
     "4be1767cfb11f58c": {
       "company": "Bosch",
       "first_seen": "2026-12-09T05:09:45.138483+00:00",
@@ -6683,11 +6678,6 @@
       "company": "General Dynamics Mission Systems",
       "first_seen": "2026-11-09T17:52:01.238762+00:00",
       "title": "Full-Stack Software Engineer Intern"
-    },
-    "72bd98bca312b636": {
-      "company": "Tesla",
-      "first_seen": "2026-09-24T06:49:59.458693+00:00",
-      "title": "Software Engineer Industrial Firmware Intern - Energy Engineering"
     },
     "72dc33860d1c24dc": {
       "company": "Lockheed Martin",
