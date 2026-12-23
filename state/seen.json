@@ -1,6 +1,6 @@
 {
   "bootstrapped": true,
-  "last_checked": "2026-12-22T22:57:34.096176+00:00",
+  "last_checked": "2026-12-23T03:12:12.861428+00:00",
   "last_day_separator": "2026-12-22",
   "postings": {
     "00090a90034254b0": {
@@ -811,11 +811,6 @@
       "title": "Data Engineer Intern",
       "url": "https://sec.wd3.myworkdayjobs.com/Samsung_Careers/job/6555-Excellence-Way-Plano-TX-USA/Data-Engineer-Intern_R122374"
     },
-    "0e2a0180d00b8604": {
-      "company": "L3Harris Technologies",
-      "first_seen": "2026-09-23T23:15:19.794046+00:00",
-      "title": "Software Engineer Intern"
-    },
     "0e2c0880fb07ecb5": {
       "company": "Blue Origin",
       "first_seen": "2026-11-12T11:51:45.625509+00:00",
@@ -1020,11 +1015,6 @@
       "silent": true,
       "title": "SSD Firmware Intern, CICD",
       "url": "https://go.vansh.nyc/1d7"
-    },
-    "133b24a116073b36": {
-      "company": "Waymo",
-      "first_seen": "2026-09-23T23:15:19.794046+00:00",
-      "title": "Software Engineer Intern - MS/PhD"
     },
     "133be5eb378c9a50": {
       "company": "Marvell",
@@ -1757,21 +1747,11 @@
       "title": "Software Developer Intern",
       "url": "https://leidos.wd5.myworkdayjobs.com/en-US/external/job/Fort-Belvoir-VA/Software-Developer-Intern_R-00197399-1"
     },
-    "20a9be820053f133": {
-      "company": "Microsoft",
-      "first_seen": "2026-09-23T23:15:19.794046+00:00",
-      "title": "Software Engineer Intern"
-    },
     "20b36e35e0930c55": {
       "company": "TikTok",
       "first_seen": "2026-11-13T07:14:29.486606+00:00",
       "title": "Research Scientist Intern - Content Ecology - Local Services",
       "url": "https://lifeattiktok.com/search/7707222170826623285"
-    },
-    "20bea1de47ed6e50": {
-      "company": "Waymo",
-      "first_seen": "2026-09-23T23:15:19.794046+00:00",
-      "title": "Machine Learning Engineer Intern - Road Understanding"
     },
     "20ee32962078d705": {
       "company": "KLA",
@@ -2085,6 +2065,12 @@
       "silent": true,
       "title": "Software Engineering Intern - Summer 2027",
       "url": "https://globalfoundries.wd1.myworkdayjobs.com/en-US/external/job/USA---Texas---Austin/Software-Engineering-Intern--Summer-2027-_JR-2604039"
+    },
+    "266c78718216296b": {
+      "company": "Bosch",
+      "first_seen": "2026-12-23T03:12:12.861428+00:00",
+      "title": "AI/ML: Foundation Models - Intern",
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168328399-ai-ml-foundation-models-intern?oga=true"
     },
     "268e1ed9ddb10ef3": {
       "company": "Garmin",
@@ -6545,11 +6531,6 @@
       "first_seen": "2026-09-30T01:40:31.474875+00:00",
       "title": "FPGA Engineer Co-op"
     },
-    "709fa5e6832f9327": {
-      "company": "General Dynamics Information Technology",
-      "first_seen": "2026-09-23T23:15:19.794046+00:00",
-      "title": "Software Development Intern"
-    },
     "70a3d451640f54d1": {
       "company": "Tesla",
       "first_seen": "2026-12-17T06:19:21.415567+00:00",
@@ -10276,11 +10257,6 @@
       "title": "Engineering Co-op, Machine Learning Hardware",
       "url": "https://go.vansh.nyc/E4"
     },
-    "b08ec9529f2bd3c3": {
-      "company": "Klaviyo",
-      "first_seen": "2026-09-23T23:15:19.794046+00:00",
-      "title": "Machine Learning Engineer Intern"
-    },
     "b09ff2aa6b96ce71": {
       "company": "Northrop Grumman",
       "first_seen": "2026-10-07T01:03:37.311380+00:00",
@@ -10743,6 +10719,12 @@
       "company": "Shield AI",
       "first_seen": "2026-10-28T07:35:04.162936+00:00",
       "title": "Software Engineer Intern"
+    },
+    "b864e547f6ba4a5d": {
+      "company": "Synopsys",
+      "first_seen": "2026-12-23T03:12:12.861428+00:00",
+      "title": "AI Intern",
+      "url": "https://synopsys.avature.net/careers/JobDetail/20168"
     },
     "b8b0ea997e7b3d98": {
       "company": "Meta",
@@ -11282,11 +11264,6 @@
       "first_seen": "2026-12-03T11:58:55.876152+00:00",
       "title": "Forward Deployed Software Engineer Intern, US Government",
       "url": "https://go.vansh.nyc/1PQ"
-    },
-    "c34b73ad5e070d5d": {
-      "company": "General Dynamics Information Technology",
-      "first_seen": "2026-09-23T23:15:19.794046+00:00",
-      "title": "Generative AI Software Development Intern"
     },
     "c351863b3d2f3294": {
       "company": "Duolingo",
@@ -14998,6 +14975,13 @@
       "title": "Research Scientist Intern - AI Infra Compute",
       "url": "https://jobs.bytedance.com/en/position/7667379221434796341/detail"
     },
+    "fb3c426210b721d7": {
+      "company": "General Dynamics Information Technology",
+      "first_seen": "2026-12-23T03:12:12.861428+00:00",
+      "silent": true,
+      "title": "Software Development Intern",
+      "url": "https://gdit.wd5.myworkdayjobs.com/external_career_site/job/USA-VA-Falls-Church/Summer-2027-Software-Development-Internship_RQ228406"
+    },
     "fb3e9fd0a7375e39": {
       "company": "General Dynamics Mission Systems",
       "first_seen": "2026-12-10T08:09:13.340246+00:00",
@@ -15232,11 +15216,6 @@
       "silent": true,
       "title": "Software Engineer Project Intern - Content AI Infrastructure",
       "url": "https://lifeattiktok.com/search/7621299118434961669"
-    },
-    "fec786fda99dd81a": {
-      "company": "Northrop Grumman",
-      "first_seen": "2026-09-23T23:15:19.794046+00:00",
-      "title": "Software Engineer Intern"
     },
     "ff39b29890ba998b": {
       "company": "Ciena",
