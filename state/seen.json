@@ -1,7 +1,7 @@
 {
   "bootstrapped": true,
-  "last_checked": "2026-12-24T16:25:21.896753+00:00",
-  "last_day_separator": "2026-12-23",
+  "last_checked": "2026-12-24T21:23:41.404911+00:00",
+  "last_day_separator": "2026-12-24",
   "postings": {
     "00090a90034254b0": {
       "company": "Toyota Research Institute",
@@ -13098,6 +13098,13 @@
       "title": "Frontend Software Engineer Intern - Ads Measurement Signal and Privacy",
       "url": "https://lifeattiktok.com/search/7668584161852229893"
     },
+    "de7cb58582276d6e": {
+      "company": "Rockwell Automation",
+      "first_seen": "2026-12-24T21:23:41.404911+00:00",
+      "silent": true,
+      "title": "Intern - Firmware Engineering",
+      "url": "https://rockwellautomation.wd1.myworkdayjobs.com/en-US/external-rockwell-automation-early-careers/job/Milwaukee-Wisconsin-United-States/Intern--Firmware-Engineering_R26-7922"
+    },
     "de98bee4f44b2821": {
       "company": "Rivian",
       "first_seen": "2026-12-02T09:30:03.645145+00:00",
@@ -13771,6 +13778,12 @@
       "company": "RTX",
       "first_seen": "2026-10-22T17:41:14.484764+00:00",
       "title": "Software Engineer Intern"
+    },
+    "e919984992376d62": {
+      "company": "Adobe",
+      "first_seen": "2026-12-24T21:23:41.404911+00:00",
+      "title": "2027 Intern - GTM AI Engineer Intern",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/XMLNAME-2027-Intern---GTM-AI-Engineer-Intern_R173509"
     },
     "e922bfd72a55627c": {
       "company": "TikTok",
