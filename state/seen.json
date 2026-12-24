@@ -1,6 +1,6 @@
 {
   "bootstrapped": true,
-  "last_checked": "2026-12-24T02:22:30.951698+00:00",
+  "last_checked": "2026-12-24T09:05:09.135429+00:00",
   "last_day_separator": "2026-12-23",
   "postings": {
     "00090a90034254b0": {
@@ -10219,11 +10219,6 @@
       "company": "RTX",
       "first_seen": "2026-10-07T01:03:37.311380+00:00",
       "title": "Software Engineer Intern"
-    },
-    "af8d2ece6f268957": {
-      "company": "ByteDance",
-      "first_seen": "2026-09-25T08:13:41.459699+00:00",
-      "title": "Software Engineer Project Intern - Security Data"
     },
     "afa4589a6c4138ef": {
       "company": "L3Harris Technologies",
