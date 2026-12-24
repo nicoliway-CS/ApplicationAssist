@@ -1,6 +1,6 @@
 {
   "bootstrapped": true,
-  "last_checked": "2026-12-23T21:58:41.394493+00:00",
+  "last_checked": "2026-12-24T02:22:30.951698+00:00",
   "last_day_separator": "2026-12-23",
   "postings": {
     "00090a90034254b0": {
@@ -2326,11 +2326,6 @@
       "title": "Software Engineering Intern - Summer 2027",
       "url": "https://globalhr.wd5.myworkdayjobs.com/en-US/rec_rtx_ext_gateway/job/US-IN-INDIANAPOLIS-206--3939-Priority-Way-S-Dr--PRIORITY-BLDG-6/Software-Engineering-Intern--Summer-2027-_01890571"
     },
-    "2b24decb69273c2c": {
-      "company": "Snowflake",
-      "first_seen": "2026-09-25T02:02:29.781333+00:00",
-      "title": "Software Engineer Intern - Database Engineering"
-    },
     "2b47e3602641d262": {
       "company": "Keysight Technologies",
       "first_seen": "2026-11-26T23:07:38.585465+00:00",
@@ -3101,6 +3096,12 @@
       "silent": true,
       "title": "Machine Learning Intern - Simulation & Closed-Loop Training",
       "url": "https://careers.withwaymo.com/jobs?gh_jid=8283558"
+    },
+    "3ba7920ffae4daf6": {
+      "company": "Adobe",
+      "first_seen": "2026-12-24T02:22:30.951698+00:00",
+      "title": "GTM AI Engineer Intern",
+      "url": "https://go.vansh.nyc/28D"
     },
     "3bb66fd14e30b7e3": {
       "company": "ByteDance",
@@ -7246,11 +7247,6 @@
       "title": "Software Integration Engineer Intern",
       "url": "https://tesla.com/careers/search/job/292366"
     },
-    "7c5458d90c6d5248": {
-      "company": "Snowflake",
-      "first_seen": "2026-09-25T02:02:29.781333+00:00",
-      "title": "Software Engineer Intern - Core, Infrastructure & Security"
-    },
     "7c57ccd0adb6a165": {
       "company": "TikTok",
       "first_seen": "2026-11-15T21:59:16.633712+00:00",
@@ -7477,6 +7473,12 @@
       "first_seen": "2026-12-14T21:44:40.132083+00:00",
       "title": "Wireless Software Engineer Intern",
       "url": "https://go.vansh.nyc/1ZW"
+    },
+    "8188b0b98e762076": {
+      "company": "ByteDance",
+      "first_seen": "2026-12-24T02:22:30.951698+00:00",
+      "title": "Software Engineer Project Intern, AI Agent Security",
+      "url": "https://go.vansh.nyc/28L"
     },
     "81a54baecd4311f3": {
       "company": "Tesla",
@@ -9884,11 +9886,6 @@
       "title": "AI/ML Software Engineer - Intern",
       "url": "https://kla.wd1.myworkdayjobs.com/en-US/search/job/Ann-Arbor-MI/AI-ML-Software-Engineer---Intern_2641701-1"
     },
-    "a93c9ddd55ac28ad": {
-      "company": "Snowflake",
-      "first_seen": "2026-09-25T02:02:29.781333+00:00",
-      "title": "Software Engineer Intern"
-    },
     "a93d02278ea09796": {
       "company": "General Dynamics Mission Systems",
       "first_seen": "2026-11-12T11:51:45.625509+00:00",
@@ -11209,6 +11206,12 @@
       "title": "DSP/ML Research Engineer Co-op",
       "url": "https://boseallaboutme.wd503.myworkdayjobs.com/Bose_Careers/job/US-MA---Framingham/DSP-ML-Research-Engineer-Co-op---Spring-2027_R29370"
     },
+    "c114868fee91cec8": {
+      "company": "Adobe",
+      "first_seen": "2026-12-24T02:22:30.951698+00:00",
+      "title": "GTM AI Engineer Intern",
+      "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---GTM-AI-Engineer-Intern_R173509"
+    },
     "c14b3f003c26a696": {
       "company": "Honeywell",
       "first_seen": "2026-12-03T11:58:55.876152+00:00",
@@ -11785,11 +11788,6 @@
       "silent": true,
       "title": "Software Engineer Intern - Vehicle Controls",
       "url": "https://jobs.ashbyhq.com/rivianvw.tech/cb3559f0-2514-45f1-8d36-a11fa1dded0c/application?embed=true"
-    },
-    "ca853a97d034f56d": {
-      "company": "Motorola",
-      "first_seen": "2026-09-24T23:35:56.698165+00:00",
-      "title": "Software Engineer Intern - Summer 2027"
     },
     "ca8b45072beece49": {
       "company": "RTX",
@@ -13266,11 +13264,6 @@
       "title": "Software Engineer Intern, Mobile",
       "url": "https://go.vansh.nyc/BF"
     },
-    "e1217cfbea1f2490": {
-      "company": "Klaviyo",
-      "first_seen": "2026-09-24T23:35:56.698165+00:00",
-      "title": "AI Engineer Intern"
-    },
     "e15ad7e2376dfc0c": {
       "company": "TikTok",
       "first_seen": "2026-11-13T21:32:42.721333+00:00",
@@ -14042,11 +14035,6 @@
     "edba9d5a1dda5533": {
       "company": "Stripe",
       "first_seen": "2026-10-01T02:35:39.147997+00:00",
-      "title": "Software Engineer Intern"
-    },
-    "edbd1bd871d83ecd": {
-      "company": "RTX",
-      "first_seen": "2026-09-24T23:35:56.698165+00:00",
       "title": "Software Engineer Intern"
     },
     "edcf7ae940a54150": {
