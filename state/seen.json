@@ -1,6 +1,6 @@
 {
   "bootstrapped": true,
-  "last_checked": "2026-12-25T01:31:10.828744+00:00",
+  "last_checked": "2026-12-25T08:01:37.521837+00:00",
   "last_day_separator": "2026-12-24",
   "postings": {
     "00090a90034254b0": {
@@ -3861,11 +3861,6 @@
       "title": "Software Engineering Intern - Connected Systems - Summer 2027",
       "url": "https://jobs.ashbyhq.com/rivianvw.tech/62e45b20-cbdc-4d16-9466-00bc158b7a7f"
     },
-    "49a405c731644b93": {
-      "company": "Tesla",
-      "first_seen": "2026-09-26T05:38:17.898953+00:00",
-      "title": "Mobile Application Software Engineer Intern - Energy Engineering"
-    },
     "49de4f635162616f": {
       "company": "Atlassian",
       "first_seen": "2026-11-12T11:51:45.625509+00:00",
@@ -5205,6 +5200,13 @@
       "silent": true,
       "title": "Software Engineering Intern",
       "url": "https://lockheedmartin.eightfold.ai/careers/job/996477990205"
+    },
+    "5c03cc976eebc831": {
+      "company": "DoorDash",
+      "first_seen": "2026-12-25T08:01:37.521837+00:00",
+      "silent": true,
+      "title": "Machine Learning Engineer Intern - Masters",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8204111"
     },
     "5c047eac590b8b1d": {
       "company": "General Dynamics Information Technology",
@@ -8972,6 +8974,13 @@
       "title": "Spring 2027 Software Engineering Internship/Co-op",
       "url": "https://job-boards.greenhouse.io/xai/jobs/5252108007"
     },
+    "9ab8e61f8142f37a": {
+      "company": "Rivian and Volkswagen Group Technologies",
+      "first_seen": "2026-12-25T08:01:37.521837+00:00",
+      "silent": true,
+      "title": "Embedded Systems Software Engineering Intern - January - August 2027",
+      "url": "https://jobs.ashbyhq.com/rivianvw.tech/f421a524-72da-4dd6-a549-bbee9e98622e/application?embed=true"
+    },
     "9abf7e34fb0aea69": {
       "company": "TikTok",
       "first_seen": "2026-12-02T09:30:03.645145+00:00",
@@ -8990,11 +8999,6 @@
       "first_seen": "2026-11-21T02:06:07.264563+00:00",
       "title": "AI/ML Intern - Vehicle Infotainment - Summer 2027",
       "url": "https://lucidmotors.com/careers/search/5290923007?gh_jid=5290923007"
-    },
-    "9afdab81901abf54": {
-      "company": "Microsoft",
-      "first_seen": "2026-09-26T05:38:17.898953+00:00",
-      "title": "Software Engineer Intern"
     },
     "9b1394c2ebde6601": {
       "company": "Tesla",
