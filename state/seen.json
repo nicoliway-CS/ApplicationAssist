@@ -1,6 +1,6 @@
 {
   "bootstrapped": true,
-  "last_checked": "2026-12-24T21:23:41.404911+00:00",
+  "last_checked": "2026-12-25T01:31:10.828744+00:00",
   "last_day_separator": "2026-12-24",
   "postings": {
     "00090a90034254b0": {
@@ -675,11 +675,6 @@
       "silent": true,
       "title": "Software Engineer Intern, Global E-commerce-Search",
       "url": "https://go.vansh.nyc/188"
-    },
-    "0ba1913bd3a03feb": {
-      "company": "RTX",
-      "first_seen": "2026-09-26T00:18:58.053590+00:00",
-      "title": "Software Engineer Intern"
     },
     "0bd48e78ffd26dff": {
       "company": "TikTok",
@@ -1411,11 +1406,6 @@
       "first_seen": "2026-10-26T17:42:12.939246+00:00",
       "title": "Software Engineer Intern"
     },
-    "1abc3f51378bc91e": {
-      "company": "Intel",
-      "first_seen": "2026-09-26T00:18:58.053590+00:00",
-      "title": "System Software Engineer PhD Intern - Intel Foundry - LTD CMT Litho Tools"
-    },
     "1ad0a6702c27f81c": {
       "company": "Emerson Electric",
       "first_seen": "2026-11-26T23:07:38.585465+00:00",
@@ -1957,11 +1947,6 @@
       "first_seen": "2026-12-15T15:47:57.138353+00:00",
       "title": "Machine Learning Engineer Intern",
       "url": "https://snapchat.wd1.myworkdayjobs.com/sourced/job/Los-Angeles-California/Machine-Learning-Engineer-Intern--Summer-2027_H127SWEMLEI"
-    },
-    "241d16dc27d193fc": {
-      "company": "Waymo",
-      "first_seen": "2026-09-26T00:18:58.053590+00:00",
-      "title": "Software Engineer Intern - Driver Refinement Foundations"
     },
     "243bb23ca51bb184": {
       "company": "RTX",
@@ -4141,11 +4126,6 @@
       "title": "ADAS Software Engineer Intern - Adpt",
       "url": "https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Warren-Michigan-United-States-of-America/XMLNAME-2027-Summer-Intern--ADAS-Software-Engineer--ADPT_JR-202621820"
     },
-    "4cf4a3fcee2e1531": {
-      "company": "Motorola",
-      "first_seen": "2026-09-26T00:18:58.053590+00:00",
-      "title": "Software Engineer Intern - Summer 2027"
-    },
     "4d5deaa52e67d3fb": {
       "company": "Lockheed Martin",
       "first_seen": "2026-11-27T23:12:56.678172+00:00",
@@ -5075,11 +5055,6 @@
       "title": "Flight Software Intern - Winter 2027",
       "url": "https://job-boards.greenhouse.io/astranis/jobs/4704595006"
     },
-    "59593ddd165e3aea": {
-      "company": "RTX",
-      "first_seen": "2026-09-26T00:18:58.053590+00:00",
-      "title": "Software Engineer Intern - Summer 2027"
-    },
     "59ae767160643709": {
       "company": "Palantir",
       "first_seen": "2026-11-14T19:52:34.095573+00:00",
@@ -5230,11 +5205,6 @@
       "silent": true,
       "title": "Software Engineering Intern",
       "url": "https://lockheedmartin.eightfold.ai/careers/job/996477990205"
-    },
-    "5c03cc976eebc831": {
-      "company": "DoorDash",
-      "first_seen": "2026-09-26T00:18:58.053590+00:00",
-      "title": "Machine Learning Engineer Intern - Masters"
     },
     "5c047eac590b8b1d": {
       "company": "General Dynamics Information Technology",
@@ -8956,11 +8926,6 @@
       "title": "AI Intern",
       "url": "https://go.vansh.nyc/28i"
     },
-    "99c775fb0ec6b9c7": {
-      "company": "Waymo",
-      "first_seen": "2026-09-26T00:18:58.053590+00:00",
-      "title": "Software Engineer Intern - MS/PhD - Systems Intelligence & Machine Learning"
-    },
     "99d19056adf99180": {
       "company": "Amazon",
       "first_seen": "2026-10-26T17:42:12.939246+00:00",
@@ -9006,11 +8971,6 @@
       "silent": true,
       "title": "Spring 2027 Software Engineering Internship/Co-op",
       "url": "https://job-boards.greenhouse.io/xai/jobs/5252108007"
-    },
-    "9ab8e61f8142f37a": {
-      "company": "Rivian and Volkswagen Group Technologies",
-      "first_seen": "2026-09-26T00:18:58.053590+00:00",
-      "title": "Embedded Systems Software Engineering Intern - January - August 2027"
     },
     "9abf7e34fb0aea69": {
       "company": "TikTok",
@@ -9452,11 +9412,6 @@
       "company": "Atlassian",
       "first_seen": "2026-10-05T22:56:53.176662+00:00",
       "title": "Data Engineer Intern"
-    },
-    "a2fc849060e4412f": {
-      "company": "Waymo",
-      "first_seen": "2026-09-26T00:18:58.053590+00:00",
-      "title": "Software Engineering Intern - MS/PhD - Sys Intel & ML"
     },
     "a3024d8c090e7a94": {
       "company": "Riot Games",
@@ -15257,6 +15212,13 @@
       "silent": true,
       "title": "WaveLogic Software Intern Spring 2027",
       "url": "https://ciena.wd5.myworkdayjobs.com/en-US/careers/job/Atlanta/WaveLogic-Software-Intern-Spring-2027_R031692"
+    },
+    "ff4e4584b835a348": {
+      "company": "General Dynamics Information Technology",
+      "first_seen": "2026-12-25T01:31:10.828744+00:00",
+      "silent": true,
+      "title": "Cloud Developer Intern",
+      "url": "https://go.vansh.nyc/29a"
     },
     "ff6415d0924dd33c": {
       "company": "General Motors",
