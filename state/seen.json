@@ -1,7 +1,7 @@
 {
   "bootstrapped": true,
-  "last_checked": "2026-12-25T15:38:10.279821+00:00",
-  "last_day_separator": "2026-12-24",
+  "last_checked": "2026-12-25T20:52:12.533787+00:00",
+  "last_day_separator": "2026-12-25",
   "postings": {
     "00090a90034254b0": {
       "company": "Toyota Research Institute",
@@ -1299,6 +1299,12 @@
       "title": "Software Engineering Intern - AIML Platform - HP IQ",
       "url": "https://hp.wd5.myworkdayjobs.com/en-US/exteu-ac-careersite/job/San-Francisco-California-United-States-of-America/Software-Engineering-Intern--AIML-Platform---HP-IQ_UNI4800"
     },
+    "188b376815784054": {
+      "company": "Lockheed Martin",
+      "first_seen": "2026-12-25T20:52:12.533787+00:00",
+      "title": "Software Intern - Technical, RMS Sikorsky Core",
+      "url": "https://lockheedmartin.eightfold.ai/careers/job/996478410895"
+    },
     "18dc1381d58f26e3": {
       "company": "RTX",
       "first_seen": "2026-12-11T01:32:46.617202+00:00",
@@ -1922,6 +1928,12 @@
       "title": "Software Test Engineer Co-op",
       "url": "https://go.vansh.nyc/1HM"
     },
+    "23a69c698c3fc773": {
+      "company": "IBM",
+      "first_seen": "2026-12-25T20:52:12.533787+00:00",
+      "title": "Back End Developer Intern",
+      "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=130876"
+    },
     "23a865b548decdc1": {
       "company": "Visa",
       "first_seen": "2026-11-26T23:07:38.585465+00:00",
@@ -2415,6 +2427,12 @@
       "title": "Embedded Software Developer - Network/Payload Intern - Winter 2027",
       "url": "https://job-boards.greenhouse.io/astranis/jobs/4704571006"
     },
+    "2d75d1aeabcf3ddc": {
+      "company": "IBM",
+      "first_seen": "2026-12-25T20:52:12.533787+00:00",
+      "title": "Hardware and Systems Developer Intern",
+      "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=130110"
+    },
     "2d77c280c04aba8a": {
       "company": "General Dynamics Mission Systems",
       "first_seen": "2026-10-17T18:54:26.638006+00:00",
@@ -2654,6 +2672,12 @@
       "silent": true,
       "title": "Research Scientist Intern - Audio User Experience - PhD",
       "url": "https://metacareers.com/jobs/1736386761384394"
+    },
+    "31d145fd08cce5c5": {
+      "company": "Lockheed Martin",
+      "first_seen": "2026-12-25T20:52:12.533787+00:00",
+      "title": "Research Engineer Intern - Technical, Advanced Technology Labs",
+      "url": "https://lockheedmartin.eightfold.ai/careers/job/996477473620"
     },
     "321bb7aebc82fabf": {
       "company": "Rivian",
@@ -3046,6 +3070,13 @@
       "title": "2027 Intern Software Engineer",
       "url": "https://ngc.wd1.myworkdayjobs.com/en-US/northrop_grumman_external_site/job/United-States-Florida-Melbourne/XMLNAME-2027-Intern-Software-Engineer_R10245255"
     },
+    "3aa1b2295a578e2c": {
+      "company": "Lockheed Martin",
+      "first_seen": "2026-12-25T20:52:12.533787+00:00",
+      "silent": true,
+      "title": "Software Engineering Intern - Summer 2027",
+      "url": "https://lockheedmartin.eightfold.ai/careers/job/996477854794"
+    },
     "3b253b66513ce040": {
       "company": "Skydio",
       "first_seen": "2026-11-11T01:31:20.242746+00:00",
@@ -3173,6 +3204,12 @@
       "first_seen": "2026-12-22T03:58:21.725277+00:00",
       "title": "Software Engineer Intern - Integration Tools",
       "url": "https://tesla.com/careers/search/job/293543"
+    },
+    "3ce2bf0651f09b82": {
+      "company": "IBM",
+      "first_seen": "2026-12-25T20:52:12.533787+00:00",
+      "title": "AI Foundations Research Intern - Software Engineer",
+      "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=131307"
     },
     "3cf75e11e06e5861": {
       "company": "Northrop Grumman",
@@ -3527,6 +3564,12 @@
       "first_seen": "2026-11-26T04:31:47.518443+00:00",
       "title": "Research Intern - Machine Learning for Biology and Healthcare",
       "url": "https://apply.careers.microsoft.com/careers/job/1970393557097217"
+    },
+    "44d5566c283cc9ba": {
+      "company": "Lockheed Martin",
+      "first_seen": "2026-12-25T20:52:12.533787+00:00",
+      "title": "FPGA Design or Verification Intern",
+      "url": "https://lockheedmartin.eightfold.ai/careers/job/996478698431"
     },
     "45318606b6a67624": {
       "company": "Microsoft",
@@ -3952,6 +3995,12 @@
       "silent": true,
       "title": "Software Engineer Intern - Vehicle Controls",
       "url": "https://jobs.ashbyhq.com/rivianvw.tech/45c38077-8bc0-43d2-aae6-e4602a7102d4/application?embed=true"
+    },
+    "4aefa016f67864a2": {
+      "company": "IBM",
+      "first_seen": "2026-12-25T20:52:12.533787+00:00",
+      "title": "Hardware Developer Intern - Supply Chain",
+      "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=131135"
     },
     "4b089548678c440d": {
       "company": "NVIDIA",
@@ -5348,6 +5397,12 @@
       "title": "Software Engineer Intern - Agentic Creation-Effect Platform",
       "url": "https://lifeattiktok.com/search/7668445566565321013"
     },
+    "5e2e6c2e98600c48": {
+      "company": "Lockheed Martin",
+      "first_seen": "2026-12-25T20:52:12.533787+00:00",
+      "title": "Software Engineering Intern",
+      "url": "https://lockheedmartin.eightfold.ai/careers/job/996478758564"
+    },
     "5e89e1f0b3738774": {
       "company": "Tesla",
       "first_seen": "2026-12-04T07:44:51.666645+00:00",
@@ -5516,6 +5571,12 @@
       "title": "Research Intern - Perception Foundation Models",
       "url": "https://careers.withwaymo.com/jobs?gh_jid=8257801"
     },
+    "60a1ee6389667d11": {
+      "company": "IBM",
+      "first_seen": "2026-12-25T20:52:12.533787+00:00",
+      "title": "Data Engineer Intern - AI & Analytics",
+      "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=128818"
+    },
     "60a53d4b9d70b2da": {
       "company": "Northrop Grumman",
       "first_seen": "2026-10-04T15:00:44.444159+00:00",
@@ -5526,6 +5587,12 @@
       "first_seen": "2026-12-13T00:36:57.659211+00:00",
       "title": "Software Test Engineering Intern",
       "url": "https://careers-gdms.icims.com/jobs/89952/software-test-engineering-intern/job"
+    },
+    "60ca44778c3d052b": {
+      "company": "IBM",
+      "first_seen": "2026-12-25T20:52:12.533787+00:00",
+      "title": "Microarchitecture / Software Intern - AI Accelerators Research",
+      "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=132416"
     },
     "60d9ef0aa42d0089": {
       "company": "TikTok",
@@ -5675,6 +5742,12 @@
       "silent": true,
       "title": "NVIDIA Spring 2027 Internships: Developer and Performance Technology",
       "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/US-CA-Santa-Clara/NVIDIA-Spring-2027-Internships--Developer-and-Performance-Technology_JR2023499"
+    },
+    "63529d4e4e597bc6": {
+      "company": "IBM",
+      "first_seen": "2026-12-25T20:52:12.533787+00:00",
+      "title": "Application Developer Intern",
+      "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=128797"
     },
     "6358a6f3ed98a535": {
       "company": "TikTok",
@@ -6090,6 +6163,12 @@
       "first_seen": "2026-10-03T23:24:00.383199+00:00",
       "title": "Software Engineer Intern"
     },
+    "6948d7ff1bdd6420": {
+      "company": "IBM",
+      "first_seen": "2026-12-25T20:52:12.533787+00:00",
+      "title": "Quantum Algorithms and Quantum Machine Learning Intern",
+      "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=132433"
+    },
     "6966649b366a371c": {
       "company": "Micron Technology",
       "first_seen": "2026-11-12T11:51:45.625509+00:00",
@@ -6435,6 +6514,12 @@
       "silent": true,
       "title": "Software Engineer Intern",
       "url": "https://coinbase.com/careers/positions/8168315?gh_jid=8168315"
+    },
+    "6fb332d6d47e8e4e": {
+      "company": "IBM",
+      "first_seen": "2026-12-25T20:52:12.533787+00:00",
+      "title": "Quantum Control Systems FPGA Developer Intern",
+      "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=133140"
     },
     "6fc392afbee070fe": {
       "company": "Rivian",
@@ -7226,6 +7311,12 @@
       "title": "Data Engineer Intern - Data Platform Global Live",
       "url": "https://lifeattiktok.com/search/7674032146438162693"
     },
+    "7c5dbb3057bebfec": {
+      "company": "Lockheed Martin",
+      "first_seen": "2026-12-25T20:52:12.533787+00:00",
+      "title": "AI Software Engineer Intern - Enterprise Business Services",
+      "url": "https://lockheedmartin.eightfold.ai/careers/job/996478497993"
+    },
     "7c68e11d640c8de6": {
       "company": "CrowdStrike",
       "first_seen": "2026-11-18T01:52:19.097837+00:00",
@@ -7244,6 +7335,12 @@
       "first_seen": "2026-11-25T03:46:54.501576+00:00",
       "title": "LLM Inference Acceleration Architecture Intern, MoE & Attention–FFN Disaggregation",
       "url": "https://go.vansh.nyc/1IH"
+    },
+    "7cb81ae6e7eb5d0b": {
+      "company": "IBM",
+      "first_seen": "2026-12-25T20:52:12.533787+00:00",
+      "title": "Data Engineer Intern - Data Services",
+      "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=128824"
     },
     "7cbb1d230a1194a9": {
       "company": "RTX",
@@ -7840,6 +7937,13 @@
       "first_seen": "2026-10-09T23:36:54.640192+00:00",
       "title": "Software Engineer Intern"
     },
+    "87fb04b11e23412b": {
+      "company": "Solidigm",
+      "first_seen": "2026-12-25T20:52:12.533787+00:00",
+      "silent": true,
+      "title": "2027 Graduate Software - Firmware & AI Engineering Internships - US",
+      "url": "https://jobs.smartrecruiters.com/Solidigm/744000147613769-2027-graduate-software-firmware-ai-engineering-internships-us?oga=true"
+    },
     "87fef37e476902b0": {
       "company": "Garmin",
       "first_seen": "2026-11-26T23:07:38.585465+00:00",
@@ -8313,6 +8417,12 @@
       "title": "Software Developer Intern - Tactical System Prototyping and Deployment",
       "url": "https://careers.jhuapl.edu/jobs/59564?icims=1"
     },
+    "910afaebf65e3842": {
+      "company": "IBM",
+      "first_seen": "2026-12-25T20:52:12.533787+00:00",
+      "title": "AI-Native Hardware-Software Co-design Research Intern",
+      "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=132725"
+    },
     "910d6354aacbb95f": {
       "company": "ASML",
       "first_seen": "2026-11-28T04:45:52.870978+00:00",
@@ -8502,6 +8612,12 @@
       "title": "Software Engineering Intern - Connectivity - Summer 2027",
       "url": "https://job-boards.greenhouse.io/hpiq/jobs/6176783004"
     },
+    "939426d93d9eb614": {
+      "company": "IBM",
+      "first_seen": "2026-12-25T20:52:12.533787+00:00",
+      "title": "Application Developer Intern - Oracle",
+      "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=128815"
+    },
     "93bf1e7389a1661e": {
       "company": "Meta",
       "first_seen": "2026-12-16T07:31:34.922506+00:00",
@@ -8588,6 +8704,12 @@
       "silent": true,
       "title": "Software Engineering Intern - Connectivity - HP IQ",
       "url": "https://hp.wd5.myworkdayjobs.com/en-US/externalcareersite/job/San-Francisco-California-United-States-of-America/Software-Engineering-Intern--Connectivity---HP-IQ_UNI4812-1"
+    },
+    "9481fd022ff90d6b": {
+      "company": "IBM",
+      "first_seen": "2026-12-25T20:52:12.533787+00:00",
+      "title": "Power Firmware Developer Intern",
+      "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=130788"
     },
     "949489ca9978b5a5": {
       "company": "HP",
@@ -9251,6 +9373,12 @@
       "title": "Software Engineer Intern",
       "url": "https://go.vansh.nyc/1Qo"
     },
+    "9fb82f308862675f": {
+      "company": "IBM",
+      "first_seen": "2026-12-25T20:52:12.533787+00:00",
+      "title": "Software Developer Intern",
+      "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=128497"
+    },
     "9fd392b0848c14d6": {
       "company": "State Street",
       "first_seen": "2026-12-08T08:27:42.013145+00:00",
@@ -9398,6 +9526,12 @@
       "company": "Northrop Grumman",
       "first_seen": "2026-11-03T10:10:23.520243+00:00",
       "title": "Software Engineer Intern"
+    },
+    "a222b16b0ad82fb9": {
+      "company": "IBM",
+      "first_seen": "2026-12-25T20:52:12.533787+00:00",
+      "title": "Quantum Hardware Test Engineer Intern",
+      "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=134130"
     },
     "a22f07135940e635": {
       "company": "Raytheon",
@@ -10089,6 +10223,12 @@
       "title": "Junior Software Development Engineer Intern",
       "url": "https://go.vansh.nyc/gC"
     },
+    "ad0c19fc69f9093e": {
+      "company": "IBM",
+      "first_seen": "2026-12-25T20:52:12.533787+00:00",
+      "title": "AI Foundations Research Intern - Research Scientist",
+      "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=131827"
+    },
     "ad67ad49e92b5297": {
       "company": "Rockwell Automation",
       "first_seen": "2026-11-26T23:07:38.585465+00:00",
@@ -10238,6 +10378,12 @@
       "silent": true,
       "title": "Software Engineer Intern - AI Tooling",
       "url": "https://tesla.com/careers/search/job/282291"
+    },
+    "b028af4897bb7f90": {
+      "company": "Lockheed Martin",
+      "first_seen": "2026-12-25T20:52:12.533787+00:00",
+      "title": "Software Engineer Intern - Technical, Space",
+      "url": "https://lockheedmartin.eightfold.ai/careers/job/996477645556"
     },
     "b081df40e995508a": {
       "company": "Rivian",
@@ -10438,6 +10584,13 @@
       "silent": true,
       "title": "Research Scientist Intern - Robotics",
       "url": "https://metacareers.com/jobs/1940312740718917"
+    },
+    "b383c0c9e8c4e099": {
+      "company": "Solidigm",
+      "first_seen": "2026-12-25T20:52:12.533787+00:00",
+      "silent": true,
+      "title": "AI Software Engineer Intern",
+      "url": "https://jobs.smartrecruiters.com/Solidigm/744000164417609-ai-software-engineer-intern?oga=true"
     },
     "b3c3610e6eee8e87": {
       "company": "Salesforce",
@@ -11236,6 +11389,13 @@
       "title": "Software Engineer Intern - AI Infrastructure Compute",
       "url": "https://jobs.bytedance.com/en/position/7667377525182662965/detail"
     },
+    "c25782e573ab5cea": {
+      "company": "Solidigm",
+      "first_seen": "2026-12-25T20:52:12.533787+00:00",
+      "silent": true,
+      "title": "2027 Undergraduate Software Development & Firmware Engineering Internships - US",
+      "url": "https://jobs.smartrecruiters.com/Solidigm/744000147613629-2027-undergraduate-software-development-firmware-engineering-internships-us?oga=true"
+    },
     "c25ed36d96c27e70": {
       "company": "Uber Freight",
       "first_seen": "2026-12-01T11:43:45.417081+00:00",
@@ -11407,6 +11567,12 @@
       "first_seen": "2026-11-13T07:14:29.486606+00:00",
       "title": "Software Engineer Intern",
       "url": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-FL-MELBOURNE-312--795-W-Nasa-Blvd--BLDG-312/Software-Engineering-Intern--Summer-2027-_01885543"
+    },
+    "c5d1d58c566b2fb5": {
+      "company": "Lockheed Martin",
+      "first_seen": "2026-12-25T20:52:12.533787+00:00",
+      "title": "Software Engineer Intern - Space",
+      "url": "https://lockheedmartin.eightfold.ai/careers/job/996477783263"
     },
     "c60c8e6d9d0d0b16": {
       "company": "Shield AI",
@@ -12563,6 +12729,12 @@
       "title": "Video/Image AI/ML Software Engineer Intern - Multimedia",
       "url": "https://jobs.bytedance.com/en/position/7670354329765464373/detail"
     },
+    "d67c0488dc98a62b": {
+      "company": "Lockheed Martin",
+      "first_seen": "2026-12-25T20:52:12.533787+00:00",
+      "title": "Cyber Software Engineer Intern - Space",
+      "url": "https://lockheedmartin.eightfold.ai/careers/job/996477642584"
+    },
     "d6990664e6cedd38": {
       "company": "Solidigm",
       "first_seen": "2026-11-26T23:07:38.585465+00:00",
@@ -12868,6 +13040,12 @@
       "title": "AI/ML Engineer Intern, Autonomous Vehicles",
       "url": "https://go.vansh.nyc/ZG"
     },
+    "db69d14b1939e077": {
+      "company": "IBM",
+      "first_seen": "2026-12-25T20:52:12.533787+00:00",
+      "title": "AI Software Engineer Intern",
+      "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=137214"
+    },
     "db6e5ca43f48f9ae": {
       "company": "SambaNova Systems",
       "first_seen": "2026-11-26T04:31:47.518443+00:00",
@@ -12906,6 +13084,12 @@
       "silent": true,
       "title": "Engineering Developer Intern - Engineering",
       "url": "https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/81252"
+    },
+    "dbc4058c8002a21d": {
+      "company": "IBM",
+      "first_seen": "2026-12-25T20:52:12.533787+00:00",
+      "title": "AI Native Systems Research Scientist Intern",
+      "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=132423"
     },
     "dbf1a480ba4a2502": {
       "company": "Roblox",
@@ -13762,6 +13946,12 @@
       "title": "Research Scientist Intern - Optical System Researcher",
       "url": "https://metacareers.com/jobs/1837238490757659"
     },
+    "e9698b26b61dec6a": {
+      "company": "IBM",
+      "first_seen": "2026-12-25T20:52:12.533787+00:00",
+      "title": "Hardware Developer Intern",
+      "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=130094"
+    },
     "e989a7e9d120064a": {
       "company": "Dell Technologies",
       "first_seen": "2026-10-21T00:16:27.358787+00:00",
@@ -14384,6 +14574,12 @@
       "silent": true,
       "title": "Software Engineer Intern - Distributed NoSQL Database Systems",
       "url": "https://jobs.bytedance.com/en/position/7668374190764050741/detail"
+    },
+    "f2d94ff0a58522a2": {
+      "company": "Lockheed Martin",
+      "first_seen": "2026-12-25T20:52:12.533787+00:00",
+      "title": "Software Engineer Intern - RMS Core",
+      "url": "https://lockheedmartin.eightfold.ai/careers/job/996478761923"
     },
     "f3013a80a24a3010": {
       "company": "Meta",
