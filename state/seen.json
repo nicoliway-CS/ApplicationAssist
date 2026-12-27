@@ -1,6 +1,6 @@
 {
   "bootstrapped": true,
-  "last_checked": "2026-12-27T14:53:00.454576+00:00",
+  "last_checked": "2026-12-27T19:21:43.456313+00:00",
   "last_day_separator": "2026-12-25",
   "postings": {
     "00090a90034254b0": {
@@ -5762,6 +5762,13 @@
       "first_seen": "2026-12-25T20:52:12.533787+00:00",
       "title": "Application Developer Intern",
       "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=128797"
+    },
+    "6352abde5f3de14b": {
+      "company": "JPMorgan Chase",
+      "first_seen": "2026-12-27T19:21:43.456313+00:00",
+      "silent": true,
+      "title": "2027 AI Research Associate Program - Internship",
+      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210800354"
     },
     "6358a6f3ed98a535": {
       "company": "TikTok",
