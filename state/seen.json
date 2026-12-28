@@ -1,7 +1,7 @@
 {
   "bootstrapped": true,
-  "last_checked": "2026-12-28T10:27:54.721125+00:00",
-  "last_day_separator": "2026-12-25",
+  "last_checked": "2026-12-28T21:02:49.565918+00:00",
+  "last_day_separator": "2026-12-28",
   "postings": {
     "00090a90034254b0": {
       "company": "Toyota Research Institute",
@@ -630,11 +630,6 @@
       "first_seen": "2026-12-08T08:27:42.013145+00:00",
       "title": "Software Engineer Intern",
       "url": "https://pinterestcareers.com/jobs?gh_jid=8443043"
-    },
-    "0ac239eb33b02f4c": {
-      "company": "RTX",
-      "first_seen": "2026-09-29T18:55:33.089992+00:00",
-      "title": "Electrical Engineer Intern"
     },
     "0af41bdc6903eb77": {
       "company": "Tesla",
@@ -2471,6 +2466,12 @@
       "title": "Embedded Hardware & Firmware Intern - Health Solutions",
       "url": "https://analogdevices.wd1.myworkdayjobs.com/en-US/external/job/US-MA-Wilmington/Embedded-Hardware---Firmware-Intern--Health-Solutions-_R269166"
     },
+    "2e0afcb29eff2218": {
+      "company": "Intel",
+      "first_seen": "2026-12-28T21:02:49.565918+00:00",
+      "title": "AI Software Engineer Intern",
+      "url": "https://intel.wd1.myworkdayjobs.com/en-us/external/job/US-Arizona-Phoenix/AI-Software-Engineering-Summer-Intern_JR0288283"
+    },
     "2e34d2e063be3a86": {
       "company": "TikTok",
       "first_seen": "2026-11-13T21:32:42.721333+00:00",
@@ -3613,11 +3614,6 @@
       "title": "Machine Learning Engineer Intern - E-Commerce Recommendation Video- 2027 Summer",
       "url": "https://lifeattiktok.com/search/7694362230074673461"
     },
-    "457e16c126bf3405": {
-      "company": "RTX",
-      "first_seen": "2026-09-29T18:55:33.089992+00:00",
-      "title": "Software Engineer Intern"
-    },
     "458db09e56953aa2": {
       "company": "GlobalFoundries",
       "first_seen": "2026-10-23T23:42:16.991557+00:00",
@@ -3931,6 +3927,12 @@
       "silent": true,
       "title": "Software Engineer Intern - Spring 2027",
       "url": "https://zipline.com/open-roles/7907191003?gh_jid=7907191003"
+    },
+    "49ed1b02cb7226eb": {
+      "company": "IBM",
+      "first_seen": "2026-12-28T21:02:49.565918+00:00",
+      "title": "Hardware Developer Intern",
+      "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=130928"
     },
     "49f0972afe963b3f": {
       "company": "ByteDance",
@@ -4495,11 +4497,6 @@
       "silent": true,
       "title": "Software Engineer Intern - Recommendation Architecture - Feeds Infrastructure",
       "url": "https://lifeattiktok.com/search/7672926068681951493"
-    },
-    "512e5cf7a7ab3dad": {
-      "company": "RTX",
-      "first_seen": "2026-09-29T18:55:33.089992+00:00",
-      "title": "Production Hardware Electrical Engineer Intern"
     },
     "51342ea260ae2d67": {
       "company": "Salesforce",
@@ -6837,11 +6834,6 @@
       "title": "Firmware Engineer Intern - New Programs Engineering",
       "url": "https://tesla.com/careers/search/job/279991"
     },
-    "73a9d1668c1a00c0": {
-      "company": "L3Harris Technologies",
-      "first_seen": "2026-09-29T18:55:33.089992+00:00",
-      "title": "Software Engineer Intern"
-    },
     "73bc69520ed3b21f": {
       "company": "Rivian",
       "first_seen": "2026-11-12T11:51:45.625509+00:00",
@@ -7074,6 +7066,13 @@
       "silent": true,
       "title": "Software Engineer Intern, Search Data Infra",
       "url": "https://go.vansh.nyc/18n"
+    },
+    "77e35b1c19231b09": {
+      "company": "Cloudflare",
+      "first_seen": "2026-12-28T21:02:49.565918+00:00",
+      "silent": true,
+      "title": "Software Engineer Intern",
+      "url": "https://boards.greenhouse.io/cloudflare/jobs/8199958"
     },
     "77e9e6ba6313f0eb": {
       "company": "Toyota Research Institute",
