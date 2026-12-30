@@ -1,6 +1,6 @@
 {
   "bootstrapped": true,
-  "last_checked": "2026-12-30T00:36:40.162297+00:00",
+  "last_checked": "2026-12-30T07:15:44.840085+00:00",
   "last_day_separator": "2026-12-29",
   "postings": {
     "00090a90034254b0": {
@@ -48,11 +48,6 @@
       "title": "Software Engineer Intern, Database Engineering",
       "url": "https://go.vansh.nyc/1Dp"
     },
-    "0097c3ed75613331": {
-      "company": "Rivian",
-      "first_seen": "2026-10-01T02:35:39.147997+00:00",
-      "title": "Software Engineer Intern Co-op - Applied AI"
-    },
     "00acfa559f2a32d1": {
       "company": "Honeywell Aerospace",
       "first_seen": "2026-11-20T12:59:04.440315+00:00",
@@ -69,11 +64,6 @@
       "company": "Nokia",
       "first_seen": "2026-10-07T01:03:37.311380+00:00",
       "title": "Mixed Signal Circuit Design Co-op"
-    },
-    "0104d7f7b9d6d2d4": {
-      "company": "Tesla",
-      "first_seen": "2026-10-01T02:35:39.147997+00:00",
-      "title": "Data Engineer Intern - Data Engineer - Applications Engineering"
     },
     "01235274e1ddc31a": {
       "company": "Honeywell",
@@ -1870,11 +1860,6 @@
       "title": "AI Compiler and Kernel Intern - Summer 2027",
       "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/US-TX-Austin/AI-Compiler-and-Kernel-Intern---Summer-2027_JR2029220-1"
     },
-    "2331b3a48d01bd48": {
-      "company": "Tesla",
-      "first_seen": "2026-10-01T02:35:39.147997+00:00",
-      "title": "Commercial UI Software Engineer Intern"
-    },
     "23334650e28ebbd7": {
       "company": "Honeywell",
       "first_seen": "2026-11-28T21:24:28.257886+00:00",
@@ -3661,11 +3646,6 @@
       "company": "Northrop Grumman",
       "first_seen": "2026-10-17T00:51:01.040518+00:00",
       "title": "Software Engineer Intern"
-    },
-    "466a7d96112bf283": {
-      "company": "Tesla",
-      "first_seen": "2026-10-01T02:35:39.147997+00:00",
-      "title": "Data Engineer Intern - Data Engineering & Business Intelligence"
     },
     "466f1e0d61be24c1": {
       "company": "Waymo",
@@ -6461,6 +6441,13 @@
       "title": "Software Engineering Intern",
       "url": "https://kla.wd1.myworkdayjobs.com/en-US/ur/job/Ann-Arbor-MI/Software-Engineering-Intern_2641821-2"
     },
+    "6f3d188b095ad6af": {
+      "company": "KLA",
+      "first_seen": "2026-12-30T07:15:44.840085+00:00",
+      "silent": true,
+      "title": "Software Engineer Intern",
+      "url": "https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/Software-Engineering-Intern_2641572"
+    },
     "6f3e839952badb1c": {
       "company": "Motorola",
       "first_seen": "2026-11-25T13:37:49.426813+00:00",
@@ -7905,6 +7892,13 @@
       "silent": true,
       "title": "Research Scientist Intern - Video Recommendations - PhD",
       "url": "https://metacareers.com/jobs/932919123033502"
+    },
+    "88558b9006b705f8": {
+      "company": "Marvell",
+      "first_seen": "2026-12-30T07:15:44.840085+00:00",
+      "silent": true,
+      "title": "Firmware Engineer Intern",
+      "url": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers2/job/Santa-Clara-CA/Firmware-Engineer-Intern--BS---Summer-2027_2604461-1"
     },
     "886c61948ff27b0f": {
       "company": "ASML",
@@ -14110,11 +14104,6 @@
       "silent": true,
       "title": "Advanced Effector Guidance Systems Electrical Engineer Intern",
       "url": "https://globalhr.wd5.myworkdayjobs.com/fr-CA/Private_Posting_No_TMP/job/US-AZ-TUCSON-M02--1151-E-Hermans-Rd--BLDG-M02/Advanced-Effector-Guidance-Systems-Electrical-Engineer-Intern--Summer-2027-_01870393-1"
-    },
-    "edba9d5a1dda5533": {
-      "company": "Stripe",
-      "first_seen": "2026-10-01T02:35:39.147997+00:00",
-      "title": "Software Engineer Intern"
     },
     "edcf7ae940a54150": {
       "company": "Micron Technology",
