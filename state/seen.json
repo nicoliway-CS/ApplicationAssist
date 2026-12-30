@@ -1,7 +1,7 @@
 {
   "bootstrapped": true,
-  "last_checked": "2026-12-30T15:18:03.580603+00:00",
-  "last_day_separator": "2026-12-29",
+  "last_checked": "2026-12-30T21:28:55.696319+00:00",
+  "last_day_separator": "2026-12-30",
   "postings": {
     "00090a90034254b0": {
       "company": "Toyota Research Institute",
@@ -6206,6 +6206,12 @@
       "first_seen": "2026-10-10T02:52:45.624573+00:00",
       "title": "IT Software Engineer Intern"
     },
+    "6a9a049fc44fa5c5": {
+      "company": "Skydio",
+      "first_seen": "2026-12-30T21:28:55.696319+00:00",
+      "title": "Embedded Software Engineer Intern",
+      "url": "https://go.vansh.nyc/2dd"
+    },
     "6abcc05d91101840": {
       "company": "Meta",
       "first_seen": "2026-11-12T11:51:45.625509+00:00",
@@ -6232,6 +6238,12 @@
       "first_seen": "2026-11-17T02:22:06.797835+00:00",
       "title": "Software Engineering Co-op - Summer/Fall",
       "url": "https://globalhr.wd5.myworkdayjobs.com/en-US/rec_rtx_ext_gateway/job/US-TX-RICHARDSON-C17--1717-Cityline-Dr--CITYLINE-C17/Software-Engineering-Co-op--Summer-Fall-_01884404"
+    },
+    "6bb8af19faceb99c": {
+      "company": "Visa",
+      "first_seen": "2026-12-30T21:28:55.696319+00:00",
+      "title": "Staff Research Scientist Intern - Foundational AI",
+      "url": "https://visa.wd5.myworkdayjobs.com/Visa_Talent_Portal/job/US---Foster-City-CA/Staff-Research-Scientist--Intern---PhD-Foundational-AI_REF088579W-3"
     },
     "6bc4a0ac2c399b73": {
       "company": "Texas Instruments",
@@ -6721,11 +6733,6 @@
       "silent": true,
       "title": "Data Engineer- Intern",
       "url": "https://lockheedmartin.eightfold.ai/careers/job/996478360115"
-    },
-    "72e329ed6cfce29c": {
-      "company": "General Dynamics Mission Systems",
-      "first_seen": "2026-10-01T16:43:16.046380+00:00",
-      "title": "Integration and Test Engineer Intern"
     },
     "72ff6ffa750b7f49": {
       "company": "Micron Technology",
@@ -9222,11 +9229,6 @@
       "title": "Flight Software Intern - Summer 2027",
       "url": "https://job-boards.greenhouse.io/astranis/jobs/4704598006"
     },
-    "9d7a50d7d34da7e2": {
-      "company": "RTX",
-      "first_seen": "2026-10-01T16:43:16.046380+00:00",
-      "title": "Electrical Engineer Co-op"
-    },
     "9d84e0b9b2f3c5a1": {
       "company": "Motorola Solutions",
       "first_seen": "2026-11-12T11:51:45.625509+00:00",
@@ -9400,11 +9402,6 @@
       "first_seen": "2026-11-13T21:32:42.721333+00:00",
       "title": "Internship/Co-Op: Data Engineer",
       "url": "https://asml.wd3.myworkdayjobs.com/en-US/asmlext1/job/San-Diego-CA-USA/Internship-Co-Op--Data-Engineer_J-00355626"
-    },
-    "a0a224a9065cb64d": {
-      "company": "RTX",
-      "first_seen": "2026-10-01T16:43:16.046380+00:00",
-      "title": "Software Engineer Intern"
     },
     "a0bd24f1a2f4ce55": {
       "company": "ASML",
@@ -10827,11 +10824,6 @@
       "silent": true,
       "title": "R&D Software Engineering - Intern",
       "url": "https://careers-keysight.icims.com/jobs/55110/job"
-    },
-    "b9fe8b1f8e74b728": {
-      "company": "Microsoft",
-      "first_seen": "2026-10-01T16:43:16.046380+00:00",
-      "title": "Software Engineer Intern - Azure Databases"
     },
     "ba320225c3b8e1e8": {
       "company": "Amazon",
@@ -13111,11 +13103,6 @@
       "title": "Software Engineering Intern - ISET-IN-2",
       "url": "https://globalhr.wd5.myworkdayjobs.com/en-US/rec_rtx_ext_gateway/job/US-VA-STERLING-291--22640-Davis-Dr--DAVIS/Software-Engineering-Intern--ISET-IN-2-_01888017"
     },
-    "dd8e035b9b496683": {
-      "company": "L3Harris Technologies",
-      "first_seen": "2026-10-01T16:43:16.046380+00:00",
-      "title": "Software Engineer Intern"
-    },
     "dda9d10a884d9bed": {
       "company": "NVIDIA",
       "first_seen": "2026-11-12T11:51:45.625509+00:00",
@@ -13989,6 +13976,12 @@
       "title": "Research Scientist Intern - Humanoid Control & Dexterous Manipulation",
       "url": "https://metacareers.com/jobs/1832390484751700"
     },
+    "ebb464c73b965643": {
+      "company": "NVIDIA",
+      "first_seen": "2026-12-30T21:28:55.696319+00:00",
+      "title": "Developer Relations Manager Intern - CSP Team - Summer 2027",
+      "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/US-CA-Santa-Clara/Developer-Relations-Manager-Intern--CSP-Team---Summer-2027_JR2032048"
+    },
     "ebb96931b7a9a1f9": {
       "company": "T-Mobile",
       "first_seen": "2026-11-27T23:12:56.678172+00:00",
@@ -14165,11 +14158,6 @@
       "silent": true,
       "title": "Robotics Applied Scientist 2 Intern",
       "url": "https://amazon.jobs/en/jobs/10591833/2027-applied-science-internship-robotics-united-states"
-    },
-    "eeac9c84e5160b7c": {
-      "company": "Tesla",
-      "first_seen": "2026-10-01T16:43:16.046380+00:00",
-      "title": "Backend Engineer Intern - Infrastructure Engineering"
     },
     "eef6cb8c9f08e5e2": {
       "company": "Rivian",
@@ -14404,11 +14392,6 @@
       "first_seen": "2026-11-21T02:06:07.264563+00:00",
       "title": "Security Software Engineer Intern",
       "url": "https://jobs.smartrecruiters.com/ServiceNow/744000162827365"
-    },
-    "f1f6f531cd1c4887": {
-      "company": "General Dynamics Mission Systems",
-      "first_seen": "2026-10-01T16:43:16.046380+00:00",
-      "title": "Software Engineer Intern"
     },
     "f223b67cbcdcf6b3": {
       "company": "ServiceNow",
