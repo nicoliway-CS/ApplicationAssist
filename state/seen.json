@@ -1,7 +1,7 @@
 {
   "bootstrapped": true,
-  "last_checked": "2026-12-31T01:53:06.089906+00:00",
-  "last_day_separator": "2026-12-30",
+  "last_checked": "2026-12-31T08:52:15.058351+00:00",
+  "last_day_separator": "2026-12-31",
   "postings": {
     "00090a90034254b0": {
       "company": "Toyota Research Institute",
@@ -2061,6 +2061,13 @@
       "first_seen": "2026-11-28T04:45:52.870978+00:00",
       "title": "Product Management MBA Intern - GenAI Data Strategy",
       "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Product-Management-MBA-Intern--GenAI-Data-Strategy---Summer-2027_JR2029639"
+    },
+    "27220e9014920221": {
+      "company": "Intel",
+      "first_seen": "2026-12-31T08:52:15.058351+00:00",
+      "silent": true,
+      "title": "Software Engineering Intern",
+      "url": "https://intel.wd1.myworkdayjobs.com/en-us/external/job/US-Oregon-Hillsboro/Software-Engineering-PhD-Intern-New-2027_JR0287458-1"
     },
     "27227b0df8f2da7d": {
       "company": "PayPal",
@@ -5842,11 +5849,6 @@
       "title": "Intern - Embedded Controls Engineering",
       "url": "https://rockwellautomation.wd1.myworkdayjobs.com/en-US/external_rockwell_automation/job/Orlando-Florida-United-States/Intern---Embedded-Controls-Engineering_R26-5043-2"
     },
-    "6587a7e8edcd1e56": {
-      "company": "Microsoft",
-      "first_seen": "2026-10-02T07:35:38.490813+00:00",
-      "title": "Software Engineer Security & Identity Intern"
-    },
     "65a9a950247edf7a": {
       "company": "HP Inc.",
       "first_seen": "2026-12-17T13:31:43.070116+00:00",
@@ -7445,6 +7447,12 @@
       "first_seen": "2026-10-21T00:16:27.358787+00:00",
       "title": "Electrical Test Engineer Intern"
     },
+    "812e12cb90cda67d": {
+      "company": "Microsoft",
+      "first_seen": "2026-12-31T08:52:15.058351+00:00",
+      "title": "Research Intern - Large Language Model Foundations",
+      "url": "https://apply.careers.microsoft.com/careers/job/1970393557168603"
+    },
     "815449fd2b4a48d0": {
       "company": "Palantir",
       "first_seen": "2026-11-12T11:51:45.625509+00:00",
@@ -8600,6 +8608,13 @@
       "company": "Motorola",
       "first_seen": "2026-10-05T16:27:59.813349+00:00",
       "title": "Android Applications Developer Intern"
+    },
+    "94201cb5c6124ade": {
+      "company": "Amazon",
+      "first_seen": "2026-12-31T08:52:15.058351+00:00",
+      "silent": true,
+      "title": "Software Engineer Intern",
+      "url": "https://amazon.jobs/en/jobs/10559746/software-development-engineer-intern-summer-2027-usa-amazon-dedicated-cloud-adc"
     },
     "942234219f388c64": {
       "company": "Meta",
@@ -13500,6 +13515,13 @@
       "silent": true,
       "title": "Software Development Engineer Intern - Summer 2027 - USA - Amazon Dedicated Cloud - ADC",
       "url": "https://amazon.jobs/jobs/10559746/apply"
+    },
+    "e52fa2372e8215f1": {
+      "company": "Marvell",
+      "first_seen": "2026-12-31T08:52:15.058351+00:00",
+      "silent": true,
+      "title": "Firmware Engineer Intern - MS - Summer 2027",
+      "url": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers2/job/Santa-Clara-CA/Firmware-Engineer-Intern--MS---Summer-2027_2604513-1"
     },
     "e55246ef0ff26bab": {
       "company": "Samsung Research America",
