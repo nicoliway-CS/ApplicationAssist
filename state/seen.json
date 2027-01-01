@@ -1,6 +1,6 @@
 {
   "bootstrapped": true,
-  "last_checked": "2026-12-31T22:27:59.717603+00:00",
+  "last_checked": "2027-01-01T03:05:09.544012+00:00",
   "last_day_separator": "2026-12-31",
   "postings": {
     "00090a90034254b0": {
@@ -2935,11 +2935,6 @@
       "title": "Software Engineering Intern, Full Stack",
       "url": "https://go.vansh.nyc/17H"
     },
-    "3809bc6e4537c90a": {
-      "company": "xAI",
-      "first_seen": "2026-10-02T23:19:51.689827+00:00",
-      "title": "Software Engineer Intern/Co-op"
-    },
     "3841d95d319209a7": {
       "company": "Waymo",
       "first_seen": "2026-11-12T11:51:45.625509+00:00",
@@ -3160,11 +3155,6 @@
       "silent": true,
       "title": "AI Hardware Engineering Intern",
       "url": "https://intel.wd1.myworkdayjobs.com/en-US/external/job/US-California-Santa-Clara/AI-Hardware-Engineering-Intern_JR0287533"
-    },
-    "3c543a97f80403a0": {
-      "company": "Tesla",
-      "first_seen": "2026-10-02T23:19:51.689827+00:00",
-      "title": "Distributed Systems Software Engineer Intern - Energy Engineering"
     },
     "3c7b48a43f2791a5": {
       "company": "Robinhood",
@@ -7116,6 +7106,12 @@
       "title": "ML Infrastructure Engineer Intern",
       "url": "https://go.vansh.nyc/1Jp"
     },
+    "79898e99e84e1c43": {
+      "company": "IBM",
+      "first_seen": "2027-01-01T03:05:09.544012+00:00",
+      "title": "AI Native Hardware & Software Codesign Intern",
+      "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=149488"
+    },
     "798dbc4ef58a7b33": {
       "company": "General Motors",
       "first_seen": "2026-12-05T21:35:16.996797+00:00",
@@ -7581,11 +7577,6 @@
       "silent": true,
       "title": "Full Stack Development Intern - Full-time Internship - Jan - June 2027",
       "url": "https://statestreet.wd1.myworkdayjobs.com/en-US/global/job/Quincy-Massachusetts/Full-Stack-Development-Intern--Full-time-Internship--Jan---June-2027-_R-801232"
-    },
-    "82cef4da385e24ce": {
-      "company": "xAI",
-      "first_seen": "2026-10-02T23:19:51.689827+00:00",
-      "title": "Software Engineering Intern Co-op"
     },
     "82e1f31e4956f635": {
       "company": "Keysight Technologies",
