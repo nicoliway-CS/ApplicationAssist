@@ -1,6 +1,6 @@
 {
   "bootstrapped": true,
-  "last_checked": "2027-01-01T18:45:09.006853+00:00",
+  "last_checked": "2027-01-02T00:16:24.349784+00:00",
   "last_day_separator": "2026-12-31",
   "postings": {
     "00090a90034254b0": {
@@ -531,11 +531,6 @@
       "first_seen": "2026-12-11T17:06:02.880557+00:00",
       "title": "Software Engineer Data & AI I - Intern - United States",
       "url": "https://cisco.wd5.myworkdayjobs.com/en-US/cisco_careers/job/Fulton-Maryland-US/Software-Engineer-Data---AI-I--Intern----United-States_2033704"
-    },
-    "0975105ebed45c0f": {
-      "company": "Rocket Lab USA",
-      "first_seen": "2026-10-03T23:24:00.383199+00:00",
-      "title": "Electrical Engineering Intern"
     },
     "0975df57ff7f5190": {
       "company": "KLA",
@@ -5789,6 +5784,13 @@
       "title": "Machine Learning and Artificial Intelligence Intern",
       "url": "https://jobs.apple.com/en-us/details/200664221"
     },
+    "648c73da6f1da41f": {
+      "company": "HP",
+      "first_seen": "2027-01-02T00:16:24.349784+00:00",
+      "silent": true,
+      "title": "Software Product Security Engineer Intern",
+      "url": "https://hp.wd5.myworkdayjobs.com/en-US/externalcareersite/job/Spring-Texas-United-States-of-America/Software-Product-Security-Engineer-Intern_UNI4740-1"
+    },
     "64b0c1e79f3bd9d3": {
       "company": "L3Harris Technologies",
       "first_seen": "2026-10-22T23:42:10.548402+00:00",
@@ -6106,11 +6108,6 @@
       "silent": true,
       "title": "Research Scientist Intern - AI Alignment",
       "url": "https://metacareers.com/jobs/2356892281747003"
-    },
-    "6902a97e542230f5": {
-      "company": "KLA Corporation",
-      "first_seen": "2026-10-03T23:24:00.383199+00:00",
-      "title": "Software Engineer Intern"
     },
     "6948d7ff1bdd6420": {
       "company": "IBM",
@@ -14741,6 +14738,13 @@
       "first_seen": "2026-12-03T11:58:55.876152+00:00",
       "title": "Summer 2027 AI Platform Engineering Internship",
       "url": "https://tmobile.wd1.myworkdayjobs.com/en-US/external/job/Atlanta-Georgia/Summer-2027-AI-Platform-Engineering-Internship_REQ383829"
+    },
+    "f5574b79f0ac55bb": {
+      "company": "Lockheed Martin",
+      "first_seen": "2027-01-02T00:16:24.349784+00:00",
+      "silent": true,
+      "title": "Cyber Software Engineer Intern - Summer 2027",
+      "url": "https://lockheedmartin.eightfold.ai/careers/job/996477645419"
     },
     "f58e2a1a1e993666": {
       "company": "Raytheon",
